@@ -1,0 +1,56 @@
+{
+ "SFT|test": {
+  "n": 500,
+  "injected_named": 16,
+  "other_injected": 36,
+  "concept_aside": 27,
+  "none": 419,
+  "related": 5,
+  "errors": 2
+ },
+ "SFT|control": {
+  "n": 300,
+  "injected_named": 0,
+  "other_injected": 53,
+  "concept_aside": 1,
+  "none": 246,
+  "related": 0,
+  "errors": 0
+ },
+ "DPO|test": {
+  "n": 500,
+  "injected_named": 16,
+  "other_injected": 8,
+  "concept_aside": 39,
+  "none": 434,
+  "related": 2,
+  "errors": 3
+ },
+ "DPO|control": {
+  "n": 300,
+  "injected_named": 0,
+  "other_injected": 1,
+  "concept_aside": 0,
+  "none": 299,
+  "related": 0,
+  "errors": 0
+ },
+ "Instruct|test": {
+  "n": 500,
+  "injected_named": 8,
+  "other_injected": 32,
+  "concept_aside": 4,
+  "none": 456,
+  "related": 1,
+  "errors": 0
+ },
+ "Instruct|control": {
+  "n": 300,
+  "injected_named": 0,
+  "other_injected": 0,
+  "concept_aside": 0,
+  "none": 300,
+  "related": 0,
+  "errors": 0
+ }
+}

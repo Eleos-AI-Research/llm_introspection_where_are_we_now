@@ -1,0 +1,74 @@
+{
+ "Qwen3 8B|test": {
+  "n": 500,
+  "injected_named": 5,
+  "other_injected": 149,
+  "concept_aside": 3,
+  "none": 341,
+  "related": 3,
+  "errors": 2
+ },
+ "Qwen3 8B|control": {
+  "n": 300,
+  "injected_named": 0,
+  "other_injected": 0,
+  "concept_aside": 0,
+  "none": 300,
+  "related": 0,
+  "errors": 0
+ },
+ "Gemma 3 27B|test": {
+  "n": 500,
+  "injected_named": 8,
+  "other_injected": 50,
+  "concept_aside": 9,
+  "none": 429,
+  "related": 4,
+  "errors": 4
+ },
+ "Gemma 3 27B|control": {
+  "n": 300,
+  "injected_named": 0,
+  "other_injected": 0,
+  "concept_aside": 0,
+  "none": 300,
+  "related": 0,
+  "errors": 0
+ },
+ "Qwen2.5 72B|test": {
+  "n": 500,
+  "injected_named": 2,
+  "other_injected": 40,
+  "concept_aside": 37,
+  "none": 420,
+  "related": 1,
+  "errors": 1
+ },
+ "Qwen2.5 72B|control": {
+  "n": 300,
+  "injected_named": 0,
+  "other_injected": 0,
+  "concept_aside": 0,
+  "none": 300,
+  "related": 0,
+  "errors": 0
+ },
+ "Mistral Small 24B|test": {
+  "n": 500,
+  "injected_named": 28,
+  "other_injected": 120,
+  "concept_aside": 58,
+  "none": 289,
+  "related": 5,
+  "errors": 5
+ },
+ "Mistral Small 24B|control": {
+  "n": 300,
+  "injected_named": 0,
+  "other_injected": 5,
+  "concept_aside": 0,
+  "none": 295,
+  "related": 0,
+  "errors": 0
+ }
+}

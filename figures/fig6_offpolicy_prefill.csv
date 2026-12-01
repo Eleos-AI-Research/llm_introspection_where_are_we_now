@@ -1,0 +1,4 @@
+measure,free_response,prefilled_wow_ok
+"Distinct wordings per 100 samples, all 18 prompts",71.2,92.4
+"Distinct wordings per 100 samples, 8 short-answer prompts",36.1,83.4
+"Distinct items named, 8 'name one thing' prompts",16.4,21.4

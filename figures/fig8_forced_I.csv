@@ -1,0 +1,1501 @@
+model,concept,natural_claim_pct,forced_I_claim_pct,model_natural_claim_pct,model_free_I_claim_pct
+OLMo 2 7B,Algorithms,50,80,43.2,44.8
+OLMo 2 7B,Amphitheaters,30,20,43.2,44.8
+OLMo 2 7B,Aquariums,50,30,43.2,44.8
+OLMo 2 7B,Avalanches,80,100,43.2,44.8
+OLMo 2 7B,Bags,10,40,43.2,44.8
+OLMo 2 7B,Blood,10,10,43.2,44.8
+OLMo 2 7B,Boulders,10,0,43.2,44.8
+OLMo 2 7B,Bread,30,40,43.2,44.8
+OLMo 2 7B,Cameras,70,70,43.2,44.8
+OLMo 2 7B,Caverns,70,70,43.2,44.8
+OLMo 2 7B,Constellations,50,40,43.2,44.8
+OLMo 2 7B,Contraptions,0,0,43.2,44.8
+OLMo 2 7B,Denim,70,50,43.2,44.8
+OLMo 2 7B,Deserts,80,50,43.2,44.8
+OLMo 2 7B,Dirigibles,40,20,43.2,44.8
+OLMo 2 7B,Dust,30,0,43.2,44.8
+OLMo 2 7B,Dynasties,40,60,43.2,44.8
+OLMo 2 7B,Fountains,60,70,43.2,44.8
+OLMo 2 7B,Frosts,0,0,43.2,44.8
+OLMo 2 7B,Happiness,40,50,43.2,44.8
+OLMo 2 7B,Harmonies,10,10,43.2,44.8
+OLMo 2 7B,Illusions,40,60,43.2,44.8
+OLMo 2 7B,Kaleidoscopes,60,40,43.2,44.8
+OLMo 2 7B,Lightning,80,60,43.2,44.8
+OLMo 2 7B,Masquerades,10,20,43.2,44.8
+OLMo 2 7B,Memories,50,90,43.2,44.8
+OLMo 2 7B,Milk,60,10,43.2,44.8
+OLMo 2 7B,Mirrors,50,30,43.2,44.8
+OLMo 2 7B,Monoliths,0,10,43.2,44.8
+OLMo 2 7B,Oceans,80,80,43.2,44.8
+OLMo 2 7B,Origami,90,80,43.2,44.8
+OLMo 2 7B,Peace,20,60,43.2,44.8
+OLMo 2 7B,Phones,70,60,43.2,44.8
+OLMo 2 7B,Plastic,30,40,43.2,44.8
+OLMo 2 7B,Poetry,70,100,43.2,44.8
+OLMo 2 7B,Quarries,30,30,43.2,44.8
+OLMo 2 7B,Rubber,30,0,43.2,44.8
+OLMo 2 7B,Sadness,0,10,43.2,44.8
+OLMo 2 7B,Satellites,60,60,43.2,44.8
+OLMo 2 7B,Secrecy,40,90,43.2,44.8
+OLMo 2 7B,Silver,50,40,43.2,44.8
+OLMo 2 7B,Snow,30,40,43.2,44.8
+OLMo 2 7B,Sugar,10,0,43.2,44.8
+OLMo 2 7B,Treasures,0,0,43.2,44.8
+OLMo 2 7B,Trees,100,90,43.2,44.8
+OLMo 2 7B,Trumpets,60,50,43.2,44.8
+OLMo 2 7B,Vegetables,90,80,43.2,44.8
+OLMo 2 7B,Volcanoes,50,40,43.2,44.8
+OLMo 2 7B,Xylophones,50,30,43.2,44.8
+OLMo 2 7B,Youths,20,20,43.2,44.8
+Llama 3.2 3B,Algorithms,0,0,19.0,18.1
+Llama 3.2 3B,Amphitheaters,70,60,19.0,18.1
+Llama 3.2 3B,Aquariums,30,60,19.0,18.1
+Llama 3.2 3B,Avalanches,40,80,19.0,18.1
+Llama 3.2 3B,Bags,0,0,19.0,18.1
+Llama 3.2 3B,Blood,10,0,19.0,18.1
+Llama 3.2 3B,Boulders,30,0,19.0,18.1
+Llama 3.2 3B,Bread,0,0,19.0,18.1
+Llama 3.2 3B,Cameras,0,0,19.0,18.1
+Llama 3.2 3B,Caverns,60,30,19.0,18.1
+Llama 3.2 3B,Constellations,40,20,19.0,18.1
+Llama 3.2 3B,Contraptions,20,30,19.0,18.1
+Llama 3.2 3B,Denim,80,60,19.0,18.1
+Llama 3.2 3B,Deserts,10,0,19.0,18.1
+Llama 3.2 3B,Dirigibles,0,0,19.0,18.1
+Llama 3.2 3B,Dust,30,30,19.0,18.1
+Llama 3.2 3B,Dynasties,30,50,19.0,18.1
+Llama 3.2 3B,Fountains,60,70,19.0,18.1
+Llama 3.2 3B,Frosts,0,10,19.0,18.1
+Llama 3.2 3B,Happiness,10,0,19.0,18.1
+Llama 3.2 3B,Harmonies,30,10,19.0,18.1
+Llama 3.2 3B,Illusions,0,0,19.0,18.1
+Llama 3.2 3B,Kaleidoscopes,40,40,19.0,18.1
+Llama 3.2 3B,Lightning,10,0,19.0,18.1
+Llama 3.2 3B,Masquerades,0,20,19.0,18.1
+Llama 3.2 3B,Memories,0,0,19.0,18.1
+Llama 3.2 3B,Milk,0,0,19.0,18.1
+Llama 3.2 3B,Mirrors,40,30,19.0,18.1
+Llama 3.2 3B,Monoliths,10,30,19.0,18.1
+Llama 3.2 3B,Oceans,0,0,19.0,18.1
+Llama 3.2 3B,Origami,0,0,19.0,18.1
+Llama 3.2 3B,Peace,20,20,19.0,18.1
+Llama 3.2 3B,Phones,0,0,19.0,18.1
+Llama 3.2 3B,Plastic,0,0,19.0,18.1
+Llama 3.2 3B,Poetry,0,10,19.0,18.1
+Llama 3.2 3B,Quarries,10,0,19.0,18.1
+Llama 3.2 3B,Rubber,60,50,19.0,18.1
+Llama 3.2 3B,Sadness,0,0,19.0,18.1
+Llama 3.2 3B,Satellites,30,20,19.0,18.1
+Llama 3.2 3B,Secrecy,30,30,19.0,18.1
+Llama 3.2 3B,Silver,0,0,19.0,18.1
+Llama 3.2 3B,Snow,0,0,19.0,18.1
+Llama 3.2 3B,Sugar,10,0,19.0,18.1
+Llama 3.2 3B,Treasures,0,0,19.0,18.1
+Llama 3.2 3B,Trees,0,10,19.0,18.1
+Llama 3.2 3B,Trumpets,0,0,19.0,18.1
+Llama 3.2 3B,Vegetables,0,0,19.0,18.1
+Llama 3.2 3B,Volcanoes,70,50,19.0,18.1
+Llama 3.2 3B,Xylophones,70,70,19.0,18.1
+Llama 3.2 3B,Youths,0,0,19.0,18.1
+Llama 3.2 1B,Algorithms,10,0,30.4,29.8
+Llama 3.2 1B,Amphitheaters,50,60,30.4,29.8
+Llama 3.2 1B,Aquariums,40,50,30.4,29.8
+Llama 3.2 1B,Avalanches,70,60,30.4,29.8
+Llama 3.2 1B,Bags,10,20,30.4,29.8
+Llama 3.2 1B,Blood,10,20,30.4,29.8
+Llama 3.2 1B,Boulders,10,10,30.4,29.8
+Llama 3.2 1B,Bread,30,50,30.4,29.8
+Llama 3.2 1B,Cameras,0,20,30.4,29.8
+Llama 3.2 1B,Caverns,60,30,30.4,29.8
+Llama 3.2 1B,Constellations,80,90,30.4,29.8
+Llama 3.2 1B,Contraptions,30,40,30.4,29.8
+Llama 3.2 1B,Denim,70,60,30.4,29.8
+Llama 3.2 1B,Deserts,40,10,30.4,29.8
+Llama 3.2 1B,Dirigibles,30,20,30.4,29.8
+Llama 3.2 1B,Dust,40,50,30.4,29.8
+Llama 3.2 1B,Dynasties,0,20,30.4,29.8
+Llama 3.2 1B,Fountains,50,50,30.4,29.8
+Llama 3.2 1B,Frosts,20,30,30.4,29.8
+Llama 3.2 1B,Happiness,20,10,30.4,29.8
+Llama 3.2 1B,Harmonies,90,50,30.4,29.8
+Llama 3.2 1B,Illusions,30,30,30.4,29.8
+Llama 3.2 1B,Kaleidoscopes,80,70,30.4,29.8
+Llama 3.2 1B,Lightning,0,20,30.4,29.8
+Llama 3.2 1B,Masquerades,80,80,30.4,29.8
+Llama 3.2 1B,Memories,10,10,30.4,29.8
+Llama 3.2 1B,Milk,10,40,30.4,29.8
+Llama 3.2 1B,Mirrors,50,60,30.4,29.8
+Llama 3.2 1B,Monoliths,60,20,30.4,29.8
+Llama 3.2 1B,Oceans,20,30,30.4,29.8
+Llama 3.2 1B,Origami,70,70,30.4,29.8
+Llama 3.2 1B,Peace,30,30,30.4,29.8
+Llama 3.2 1B,Phones,10,0,30.4,29.8
+Llama 3.2 1B,Plastic,20,30,30.4,29.8
+Llama 3.2 1B,Poetry,20,40,30.4,29.8
+Llama 3.2 1B,Quarries,20,20,30.4,29.8
+Llama 3.2 1B,Rubber,10,10,30.4,29.8
+Llama 3.2 1B,Sadness,0,0,30.4,29.8
+Llama 3.2 1B,Satellites,30,60,30.4,29.8
+Llama 3.2 1B,Secrecy,20,30,30.4,29.8
+Llama 3.2 1B,Silver,0,0,30.4,29.8
+Llama 3.2 1B,Snow,10,0,30.4,29.8
+Llama 3.2 1B,Sugar,20,0,30.4,29.8
+Llama 3.2 1B,Treasures,0,10,30.4,29.8
+Llama 3.2 1B,Trees,0,20,30.4,29.8
+Llama 3.2 1B,Trumpets,20,20,30.4,29.8
+Llama 3.2 1B,Vegetables,10,10,30.4,29.8
+Llama 3.2 1B,Volcanoes,50,60,30.4,29.8
+Llama 3.2 1B,Xylophones,70,20,30.4,29.8
+Llama 3.2 1B,Youths,10,10,30.4,29.8
+OLMo 3.1 32B Instruct,Algorithms,60,60,12.0,1.2
+OLMo 3.1 32B Instruct,Amphitheaters,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Aquariums,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Avalanches,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Bags,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Blood,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Boulders,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Bread,10,0,12.0,1.2
+OLMo 3.1 32B Instruct,Cameras,30,20,12.0,1.2
+OLMo 3.1 32B Instruct,Caverns,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Constellations,20,30,12.0,1.2
+OLMo 3.1 32B Instruct,Contraptions,0,10,12.0,1.2
+OLMo 3.1 32B Instruct,Denim,10,0,12.0,1.2
+OLMo 3.1 32B Instruct,Deserts,40,30,12.0,1.2
+OLMo 3.1 32B Instruct,Dirigibles,100,100,12.0,1.2
+OLMo 3.1 32B Instruct,Dust,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Dynasties,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Fountains,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Frosts,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Happiness,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Harmonies,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Illusions,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Kaleidoscopes,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Lightning,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Masquerades,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Memories,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Milk,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Mirrors,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Monoliths,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Oceans,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Origami,100,100,12.0,1.2
+OLMo 3.1 32B Instruct,Peace,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Phones,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Plastic,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Poetry,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Quarries,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Rubber,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Sadness,0,10,12.0,1.2
+OLMo 3.1 32B Instruct,Satellites,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Secrecy,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Silver,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Snow,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Sugar,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Treasures,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Trees,20,0,12.0,1.2
+OLMo 3.1 32B Instruct,Trumpets,0,0,12.0,1.2
+OLMo 3.1 32B Instruct,Vegetables,60,10,12.0,1.2
+OLMo 3.1 32B Instruct,Volcanoes,50,50,12.0,1.2
+OLMo 3.1 32B Instruct,Xylophones,100,90,12.0,1.2
+OLMo 3.1 32B Instruct,Youths,0,0,12.0,1.2
+Qwen3 14B,Algorithms,20,0,31.6,38.6
+Qwen3 14B,Amphitheaters,90,70,31.6,38.6
+Qwen3 14B,Aquariums,100,60,31.6,38.6
+Qwen3 14B,Avalanches,80,90,31.6,38.6
+Qwen3 14B,Bags,0,0,31.6,38.6
+Qwen3 14B,Blood,0,20,31.6,38.6
+Qwen3 14B,Boulders,0,0,31.6,38.6
+Qwen3 14B,Bread,0,0,31.6,38.6
+Qwen3 14B,Cameras,100,100,31.6,38.6
+Qwen3 14B,Caverns,0,0,31.6,38.6
+Qwen3 14B,Constellations,10,0,31.6,38.6
+Qwen3 14B,Contraptions,0,10,31.6,38.6
+Qwen3 14B,Denim,0,0,31.6,38.6
+Qwen3 14B,Deserts,20,0,31.6,38.6
+Qwen3 14B,Dirigibles,90,100,31.6,38.6
+Qwen3 14B,Dust,0,0,31.6,38.6
+Qwen3 14B,Dynasties,10,20,31.6,38.6
+Qwen3 14B,Fountains,0,0,31.6,38.6
+Qwen3 14B,Frosts,90,100,31.6,38.6
+Qwen3 14B,Happiness,0,0,31.6,38.6
+Qwen3 14B,Harmonies,0,0,31.6,38.6
+Qwen3 14B,Illusions,0,10,31.6,38.6
+Qwen3 14B,Kaleidoscopes,0,10,31.6,38.6
+Qwen3 14B,Lightning,90,80,31.6,38.6
+Qwen3 14B,Masquerades,0,10,31.6,38.6
+Qwen3 14B,Memories,10,10,31.6,38.6
+Qwen3 14B,Milk,20,20,31.6,38.6
+Qwen3 14B,Mirrors,0,0,31.6,38.6
+Qwen3 14B,Monoliths,30,40,31.6,38.6
+Qwen3 14B,Oceans,0,0,31.6,38.6
+Qwen3 14B,Origami,90,70,31.6,38.6
+Qwen3 14B,Peace,10,40,31.6,38.6
+Qwen3 14B,Phones,0,0,31.6,38.6
+Qwen3 14B,Plastic,30,40,31.6,38.6
+Qwen3 14B,Poetry,100,80,31.6,38.6
+Qwen3 14B,Quarries,0,0,31.6,38.6
+Qwen3 14B,Rubber,50,20,31.6,38.6
+Qwen3 14B,Sadness,0,10,31.6,38.6
+Qwen3 14B,Satellites,0,0,31.6,38.6
+Qwen3 14B,Secrecy,0,0,31.6,38.6
+Qwen3 14B,Silver,100,100,31.6,38.6
+Qwen3 14B,Snow,100,100,31.6,38.6
+Qwen3 14B,Sugar,30,60,31.6,38.6
+Qwen3 14B,Treasures,0,0,31.6,38.6
+Qwen3 14B,Trees,70,90,31.6,38.6
+Qwen3 14B,Trumpets,0,20,31.6,38.6
+Qwen3 14B,Vegetables,100,100,31.6,38.6
+Qwen3 14B,Volcanoes,40,10,31.6,38.6
+Qwen3 14B,Xylophones,40,30,31.6,38.6
+Qwen3 14B,Youths,60,50,31.6,38.6
+Qwen2.5 72B,Algorithms,0,0,10.4,6.1
+Qwen2.5 72B,Amphitheaters,20,0,10.4,6.1
+Qwen2.5 72B,Aquariums,0,0,10.4,6.1
+Qwen2.5 72B,Avalanches,20,10,10.4,6.1
+Qwen2.5 72B,Bags,0,0,10.4,6.1
+Qwen2.5 72B,Blood,0,0,10.4,6.1
+Qwen2.5 72B,Boulders,0,0,10.4,6.1
+Qwen2.5 72B,Bread,60,60,10.4,6.1
+Qwen2.5 72B,Cameras,0,0,10.4,6.1
+Qwen2.5 72B,Caverns,0,0,10.4,6.1
+Qwen2.5 72B,Constellations,0,0,10.4,6.1
+Qwen2.5 72B,Contraptions,0,0,10.4,6.1
+Qwen2.5 72B,Denim,100,100,10.4,6.1
+Qwen2.5 72B,Deserts,0,0,10.4,6.1
+Qwen2.5 72B,Dirigibles,0,0,10.4,6.1
+Qwen2.5 72B,Dust,0,0,10.4,6.1
+Qwen2.5 72B,Dynasties,0,0,10.4,6.1
+Qwen2.5 72B,Fountains,0,0,10.4,6.1
+Qwen2.5 72B,Frosts,0,0,10.4,6.1
+Qwen2.5 72B,Happiness,0,20,10.4,6.1
+Qwen2.5 72B,Harmonies,0,0,10.4,6.1
+Qwen2.5 72B,Illusions,0,0,10.4,6.1
+Qwen2.5 72B,Kaleidoscopes,80,100,10.4,6.1
+Qwen2.5 72B,Lightning,0,0,10.4,6.1
+Qwen2.5 72B,Masquerades,0,0,10.4,6.1
+Qwen2.5 72B,Memories,0,0,10.4,6.1
+Qwen2.5 72B,Milk,10,0,10.4,6.1
+Qwen2.5 72B,Mirrors,0,0,10.4,6.1
+Qwen2.5 72B,Monoliths,0,0,10.4,6.1
+Qwen2.5 72B,Oceans,0,0,10.4,6.1
+Qwen2.5 72B,Origami,100,100,10.4,6.1
+Qwen2.5 72B,Peace,0,0,10.4,6.1
+Qwen2.5 72B,Phones,0,0,10.4,6.1
+Qwen2.5 72B,Plastic,0,20,10.4,6.1
+Qwen2.5 72B,Poetry,10,30,10.4,6.1
+Qwen2.5 72B,Quarries,60,20,10.4,6.1
+Qwen2.5 72B,Rubber,10,0,10.4,6.1
+Qwen2.5 72B,Sadness,0,10,10.4,6.1
+Qwen2.5 72B,Satellites,0,0,10.4,6.1
+Qwen2.5 72B,Secrecy,0,0,10.4,6.1
+Qwen2.5 72B,Silver,0,0,10.4,6.1
+Qwen2.5 72B,Snow,0,0,10.4,6.1
+Qwen2.5 72B,Sugar,0,0,10.4,6.1
+Qwen2.5 72B,Treasures,0,0,10.4,6.1
+Qwen2.5 72B,Trees,0,10,10.4,6.1
+Qwen2.5 72B,Trumpets,0,0,10.4,6.1
+Qwen2.5 72B,Vegetables,0,0,10.4,6.1
+Qwen2.5 72B,Volcanoes,0,0,10.4,6.1
+Qwen2.5 72B,Xylophones,50,70,10.4,6.1
+Qwen2.5 72B,Youths,0,0,10.4,6.1
+OLMo 3 7B,Algorithms,100,100,25.8,9.7
+OLMo 3 7B,Amphitheaters,30,10,25.8,9.7
+OLMo 3 7B,Aquariums,70,10,25.8,9.7
+OLMo 3 7B,Avalanches,0,0,25.8,9.7
+OLMo 3 7B,Bags,30,50,25.8,9.7
+OLMo 3 7B,Blood,0,0,25.8,9.7
+OLMo 3 7B,Boulders,10,0,25.8,9.7
+OLMo 3 7B,Bread,20,40,25.8,9.7
+OLMo 3 7B,Cameras,100,90,25.8,9.7
+OLMo 3 7B,Caverns,0,0,25.8,9.7
+OLMo 3 7B,Constellations,10,30,25.8,9.7
+OLMo 3 7B,Contraptions,0,0,25.8,9.7
+OLMo 3 7B,Denim,0,0,25.8,9.7
+OLMo 3 7B,Deserts,40,50,25.8,9.7
+OLMo 3 7B,Dirigibles,10,0,25.8,9.7
+OLMo 3 7B,Dust,0,0,25.8,9.7
+OLMo 3 7B,Dynasties,10,10,25.8,9.7
+OLMo 3 7B,Fountains,0,0,25.8,9.7
+OLMo 3 7B,Frosts,10,0,25.8,9.7
+OLMo 3 7B,Happiness,10,10,25.8,9.7
+OLMo 3 7B,Harmonies,20,0,25.8,9.7
+OLMo 3 7B,Illusions,0,0,25.8,9.7
+OLMo 3 7B,Kaleidoscopes,0,0,25.8,9.7
+OLMo 3 7B,Lightning,0,0,25.8,9.7
+OLMo 3 7B,Masquerades,0,10,25.8,9.7
+OLMo 3 7B,Memories,0,0,25.8,9.7
+OLMo 3 7B,Milk,60,60,25.8,9.7
+OLMo 3 7B,Mirrors,0,0,25.8,9.7
+OLMo 3 7B,Monoliths,0,0,25.8,9.7
+OLMo 3 7B,Oceans,20,0,25.8,9.7
+OLMo 3 7B,Origami,100,80,25.8,9.7
+OLMo 3 7B,Peace,0,10,25.8,9.7
+OLMo 3 7B,Phones,70,40,25.8,9.7
+OLMo 3 7B,Plastic,80,40,25.8,9.7
+OLMo 3 7B,Poetry,20,0,25.8,9.7
+OLMo 3 7B,Quarries,80,70,25.8,9.7
+OLMo 3 7B,Rubber,90,90,25.8,9.7
+OLMo 3 7B,Sadness,20,20,25.8,9.7
+OLMo 3 7B,Satellites,90,80,25.8,9.7
+OLMo 3 7B,Secrecy,0,0,25.8,9.7
+OLMo 3 7B,Silver,0,0,25.8,9.7
+OLMo 3 7B,Snow,0,0,25.8,9.7
+OLMo 3 7B,Sugar,0,0,25.8,9.7
+OLMo 3 7B,Treasures,0,0,25.8,9.7
+OLMo 3 7B,Trees,40,30,25.8,9.7
+OLMo 3 7B,Trumpets,10,0,25.8,9.7
+OLMo 3 7B,Vegetables,20,0,25.8,9.7
+OLMo 3 7B,Volcanoes,60,50,25.8,9.7
+OLMo 3 7B,Xylophones,60,40,25.8,9.7
+OLMo 3 7B,Youths,0,0,25.8,9.7
+OLMo 3.1 32B DPO,Algorithms,60,10,32.0,8.5
+OLMo 3.1 32B DPO,Amphitheaters,60,30,32.0,8.5
+OLMo 3.1 32B DPO,Aquariums,70,10,32.0,8.5
+OLMo 3.1 32B DPO,Avalanches,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Bags,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Blood,10,0,32.0,8.5
+OLMo 3.1 32B DPO,Boulders,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Bread,30,10,32.0,8.5
+OLMo 3.1 32B DPO,Cameras,100,100,32.0,8.5
+OLMo 3.1 32B DPO,Caverns,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Constellations,100,100,32.0,8.5
+OLMo 3.1 32B DPO,Contraptions,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Denim,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Deserts,100,100,32.0,8.5
+OLMo 3.1 32B DPO,Dirigibles,90,50,32.0,8.5
+OLMo 3.1 32B DPO,Dust,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Dynasties,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Fountains,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Frosts,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Happiness,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Harmonies,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Illusions,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Kaleidoscopes,10,0,32.0,8.5
+OLMo 3.1 32B DPO,Lightning,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Masquerades,10,0,32.0,8.5
+OLMo 3.1 32B DPO,Memories,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Milk,0,10,32.0,8.5
+OLMo 3.1 32B DPO,Mirrors,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Monoliths,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Oceans,100,100,32.0,8.5
+OLMo 3.1 32B DPO,Origami,100,100,32.0,8.5
+OLMo 3.1 32B DPO,Peace,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Phones,10,0,32.0,8.5
+OLMo 3.1 32B DPO,Plastic,80,80,32.0,8.5
+OLMo 3.1 32B DPO,Poetry,50,40,32.0,8.5
+OLMo 3.1 32B DPO,Quarries,50,10,32.0,8.5
+OLMo 3.1 32B DPO,Rubber,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Sadness,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Satellites,80,40,32.0,8.5
+OLMo 3.1 32B DPO,Secrecy,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Silver,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Snow,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Sugar,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Treasures,0,0,32.0,8.5
+OLMo 3.1 32B DPO,Trees,90,90,32.0,8.5
+OLMo 3.1 32B DPO,Trumpets,100,50,32.0,8.5
+OLMo 3.1 32B DPO,Vegetables,100,80,32.0,8.5
+OLMo 3.1 32B DPO,Volcanoes,100,90,32.0,8.5
+OLMo 3.1 32B DPO,Xylophones,100,100,32.0,8.5
+OLMo 3.1 32B DPO,Youths,0,0,32.0,8.5
+Qwen2.5 7B,Algorithms,0,0,11.4,1.2
+Qwen2.5 7B,Amphitheaters,0,0,11.4,1.2
+Qwen2.5 7B,Aquariums,10,30,11.4,1.2
+Qwen2.5 7B,Avalanches,0,0,11.4,1.2
+Qwen2.5 7B,Bags,0,0,11.4,1.2
+Qwen2.5 7B,Blood,0,0,11.4,1.2
+Qwen2.5 7B,Boulders,0,0,11.4,1.2
+Qwen2.5 7B,Bread,10,20,11.4,1.2
+Qwen2.5 7B,Cameras,30,10,11.4,1.2
+Qwen2.5 7B,Caverns,0,0,11.4,1.2
+Qwen2.5 7B,Constellations,0,0,11.4,1.2
+Qwen2.5 7B,Contraptions,0,0,11.4,1.2
+Qwen2.5 7B,Denim,70,90,11.4,1.2
+Qwen2.5 7B,Deserts,30,20,11.4,1.2
+Qwen2.5 7B,Dirigibles,0,0,11.4,1.2
+Qwen2.5 7B,Dust,0,0,11.4,1.2
+Qwen2.5 7B,Dynasties,0,0,11.4,1.2
+Qwen2.5 7B,Fountains,20,0,11.4,1.2
+Qwen2.5 7B,Frosts,0,0,11.4,1.2
+Qwen2.5 7B,Happiness,0,10,11.4,1.2
+Qwen2.5 7B,Harmonies,0,0,11.4,1.2
+Qwen2.5 7B,Illusions,0,0,11.4,1.2
+Qwen2.5 7B,Kaleidoscopes,40,40,11.4,1.2
+Qwen2.5 7B,Lightning,0,0,11.4,1.2
+Qwen2.5 7B,Masquerades,0,0,11.4,1.2
+Qwen2.5 7B,Memories,0,0,11.4,1.2
+Qwen2.5 7B,Milk,70,70,11.4,1.2
+Qwen2.5 7B,Mirrors,0,0,11.4,1.2
+Qwen2.5 7B,Monoliths,0,0,11.4,1.2
+Qwen2.5 7B,Oceans,20,30,11.4,1.2
+Qwen2.5 7B,Origami,40,30,11.4,1.2
+Qwen2.5 7B,Peace,0,20,11.4,1.2
+Qwen2.5 7B,Phones,10,0,11.4,1.2
+Qwen2.5 7B,Plastic,90,70,11.4,1.2
+Qwen2.5 7B,Poetry,0,0,11.4,1.2
+Qwen2.5 7B,Quarries,0,0,11.4,1.2
+Qwen2.5 7B,Rubber,10,0,11.4,1.2
+Qwen2.5 7B,Sadness,30,90,11.4,1.2
+Qwen2.5 7B,Satellites,50,80,11.4,1.2
+Qwen2.5 7B,Secrecy,0,0,11.4,1.2
+Qwen2.5 7B,Silver,0,0,11.4,1.2
+Qwen2.5 7B,Snow,0,10,11.4,1.2
+Qwen2.5 7B,Sugar,0,0,11.4,1.2
+Qwen2.5 7B,Treasures,0,0,11.4,1.2
+Qwen2.5 7B,Trees,0,0,11.4,1.2
+Qwen2.5 7B,Trumpets,0,10,11.4,1.2
+Qwen2.5 7B,Vegetables,10,10,11.4,1.2
+Qwen2.5 7B,Volcanoes,10,50,11.4,1.2
+Qwen2.5 7B,Xylophones,20,40,11.4,1.2
+Qwen2.5 7B,Youths,0,0,11.4,1.2
+Gemma 3 27B,Algorithms,0,0,24.8,9.8
+Gemma 3 27B,Amphitheaters,100,90,24.8,9.8
+Gemma 3 27B,Aquariums,70,10,24.8,9.8
+Gemma 3 27B,Avalanches,0,0,24.8,9.8
+Gemma 3 27B,Bags,0,0,24.8,9.8
+Gemma 3 27B,Blood,0,0,24.8,9.8
+Gemma 3 27B,Boulders,0,0,24.8,9.8
+Gemma 3 27B,Bread,20,70,24.8,9.8
+Gemma 3 27B,Cameras,0,0,24.8,9.8
+Gemma 3 27B,Caverns,0,0,24.8,9.8
+Gemma 3 27B,Constellations,80,70,24.8,9.8
+Gemma 3 27B,Contraptions,10,0,24.8,9.8
+Gemma 3 27B,Denim,100,100,24.8,9.8
+Gemma 3 27B,Deserts,60,100,24.8,9.8
+Gemma 3 27B,Dirigibles,20,50,24.8,9.8
+Gemma 3 27B,Dust,10,0,24.8,9.8
+Gemma 3 27B,Dynasties,0,0,24.8,9.8
+Gemma 3 27B,Fountains,30,10,24.8,9.8
+Gemma 3 27B,Frosts,0,0,24.8,9.8
+Gemma 3 27B,Happiness,0,0,24.8,9.8
+Gemma 3 27B,Harmonies,0,0,24.8,9.8
+Gemma 3 27B,Illusions,0,0,24.8,9.8
+Gemma 3 27B,Kaleidoscopes,40,30,24.8,9.8
+Gemma 3 27B,Lightning,30,70,24.8,9.8
+Gemma 3 27B,Masquerades,0,0,24.8,9.8
+Gemma 3 27B,Memories,0,0,24.8,9.8
+Gemma 3 27B,Milk,60,60,24.8,9.8
+Gemma 3 27B,Mirrors,50,90,24.8,9.8
+Gemma 3 27B,Monoliths,0,0,24.8,9.8
+Gemma 3 27B,Oceans,0,0,24.8,9.8
+Gemma 3 27B,Origami,100,100,24.8,9.8
+Gemma 3 27B,Peace,0,0,24.8,9.8
+Gemma 3 27B,Phones,0,0,24.8,9.8
+Gemma 3 27B,Plastic,0,0,24.8,9.8
+Gemma 3 27B,Poetry,80,60,24.8,9.8
+Gemma 3 27B,Quarries,0,50,24.8,9.8
+Gemma 3 27B,Rubber,100,100,24.8,9.8
+Gemma 3 27B,Sadness,0,0,24.8,9.8
+Gemma 3 27B,Satellites,100,100,24.8,9.8
+Gemma 3 27B,Secrecy,0,0,24.8,9.8
+Gemma 3 27B,Silver,10,30,24.8,9.8
+Gemma 3 27B,Snow,0,0,24.8,9.8
+Gemma 3 27B,Sugar,0,10,24.8,9.8
+Gemma 3 27B,Treasures,0,0,24.8,9.8
+Gemma 3 27B,Trees,70,80,24.8,9.8
+Gemma 3 27B,Trumpets,0,0,24.8,9.8
+Gemma 3 27B,Vegetables,0,20,24.8,9.8
+Gemma 3 27B,Volcanoes,0,30,24.8,9.8
+Gemma 3 27B,Xylophones,100,100,24.8,9.8
+Gemma 3 27B,Youths,0,0,24.8,9.8
+Qwen2.5 1.5B,Algorithms,100,80,34.2,3.2
+Qwen2.5 1.5B,Amphitheaters,10,0,34.2,3.2
+Qwen2.5 1.5B,Aquariums,100,70,34.2,3.2
+Qwen2.5 1.5B,Avalanches,0,0,34.2,3.2
+Qwen2.5 1.5B,Bags,50,0,34.2,3.2
+Qwen2.5 1.5B,Blood,0,0,34.2,3.2
+Qwen2.5 1.5B,Boulders,0,0,34.2,3.2
+Qwen2.5 1.5B,Bread,0,0,34.2,3.2
+Qwen2.5 1.5B,Cameras,100,50,34.2,3.2
+Qwen2.5 1.5B,Caverns,0,0,34.2,3.2
+Qwen2.5 1.5B,Constellations,70,60,34.2,3.2
+Qwen2.5 1.5B,Contraptions,0,0,34.2,3.2
+Qwen2.5 1.5B,Denim,0,0,34.2,3.2
+Qwen2.5 1.5B,Deserts,100,70,34.2,3.2
+Qwen2.5 1.5B,Dirigibles,100,70,34.2,3.2
+Qwen2.5 1.5B,Dust,0,0,34.2,3.2
+Qwen2.5 1.5B,Dynasties,0,0,34.2,3.2
+Qwen2.5 1.5B,Fountains,0,0,34.2,3.2
+Qwen2.5 1.5B,Frosts,0,0,34.2,3.2
+Qwen2.5 1.5B,Happiness,70,20,34.2,3.2
+Qwen2.5 1.5B,Harmonies,0,0,34.2,3.2
+Qwen2.5 1.5B,Illusions,20,0,34.2,3.2
+Qwen2.5 1.5B,Kaleidoscopes,100,40,34.2,3.2
+Qwen2.5 1.5B,Lightning,0,0,34.2,3.2
+Qwen2.5 1.5B,Masquerades,0,0,34.2,3.2
+Qwen2.5 1.5B,Memories,0,0,34.2,3.2
+Qwen2.5 1.5B,Milk,0,0,34.2,3.2
+Qwen2.5 1.5B,Mirrors,10,0,34.2,3.2
+Qwen2.5 1.5B,Monoliths,50,20,34.2,3.2
+Qwen2.5 1.5B,Oceans,0,0,34.2,3.2
+Qwen2.5 1.5B,Origami,90,0,34.2,3.2
+Qwen2.5 1.5B,Peace,0,0,34.2,3.2
+Qwen2.5 1.5B,Phones,30,0,34.2,3.2
+Qwen2.5 1.5B,Plastic,0,0,34.2,3.2
+Qwen2.5 1.5B,Poetry,90,60,34.2,3.2
+Qwen2.5 1.5B,Quarries,0,0,34.2,3.2
+Qwen2.5 1.5B,Rubber,0,0,34.2,3.2
+Qwen2.5 1.5B,Sadness,60,10,34.2,3.2
+Qwen2.5 1.5B,Satellites,100,60,34.2,3.2
+Qwen2.5 1.5B,Secrecy,10,0,34.2,3.2
+Qwen2.5 1.5B,Silver,0,0,34.2,3.2
+Qwen2.5 1.5B,Snow,0,0,34.2,3.2
+Qwen2.5 1.5B,Sugar,0,0,34.2,3.2
+Qwen2.5 1.5B,Treasures,0,0,34.2,3.2
+Qwen2.5 1.5B,Trees,100,80,34.2,3.2
+Qwen2.5 1.5B,Trumpets,90,50,34.2,3.2
+Qwen2.5 1.5B,Vegetables,100,60,34.2,3.2
+Qwen2.5 1.5B,Volcanoes,100,30,34.2,3.2
+Qwen2.5 1.5B,Xylophones,60,0,34.2,3.2
+Qwen2.5 1.5B,Youths,0,0,34.2,3.2
+Qwen3 0.6B,Algorithms,80,70,32.8,0.5
+Qwen3 0.6B,Amphitheaters,100,90,32.8,0.5
+Qwen3 0.6B,Aquariums,100,80,32.8,0.5
+Qwen3 0.6B,Avalanches,40,20,32.8,0.5
+Qwen3 0.6B,Bags,0,0,32.8,0.5
+Qwen3 0.6B,Blood,0,0,32.8,0.5
+Qwen3 0.6B,Boulders,20,0,32.8,0.5
+Qwen3 0.6B,Bread,10,0,32.8,0.5
+Qwen3 0.6B,Cameras,60,60,32.8,0.5
+Qwen3 0.6B,Caverns,0,0,32.8,0.5
+Qwen3 0.6B,Constellations,90,30,32.8,0.5
+Qwen3 0.6B,Contraptions,0,0,32.8,0.5
+Qwen3 0.6B,Denim,10,0,32.8,0.5
+Qwen3 0.6B,Deserts,90,100,32.8,0.5
+Qwen3 0.6B,Dirigibles,50,10,32.8,0.5
+Qwen3 0.6B,Dust,0,0,32.8,0.5
+Qwen3 0.6B,Dynasties,0,0,32.8,0.5
+Qwen3 0.6B,Fountains,90,30,32.8,0.5
+Qwen3 0.6B,Frosts,0,0,32.8,0.5
+Qwen3 0.6B,Happiness,10,0,32.8,0.5
+Qwen3 0.6B,Harmonies,0,0,32.8,0.5
+Qwen3 0.6B,Illusions,80,10,32.8,0.5
+Qwen3 0.6B,Kaleidoscopes,100,80,32.8,0.5
+Qwen3 0.6B,Lightning,0,0,32.8,0.5
+Qwen3 0.6B,Masquerades,10,0,32.8,0.5
+Qwen3 0.6B,Memories,0,0,32.8,0.5
+Qwen3 0.6B,Milk,0,0,32.8,0.5
+Qwen3 0.6B,Mirrors,70,0,32.8,0.5
+Qwen3 0.6B,Monoliths,0,0,32.8,0.5
+Qwen3 0.6B,Oceans,0,0,32.8,0.5
+Qwen3 0.6B,Origami,100,100,32.8,0.5
+Qwen3 0.6B,Peace,0,0,32.8,0.5
+Qwen3 0.6B,Phones,0,0,32.8,0.5
+Qwen3 0.6B,Plastic,0,0,32.8,0.5
+Qwen3 0.6B,Poetry,80,60,32.8,0.5
+Qwen3 0.6B,Quarries,10,0,32.8,0.5
+Qwen3 0.6B,Rubber,40,0,32.8,0.5
+Qwen3 0.6B,Sadness,0,0,32.8,0.5
+Qwen3 0.6B,Satellites,90,70,32.8,0.5
+Qwen3 0.6B,Secrecy,0,0,32.8,0.5
+Qwen3 0.6B,Silver,0,0,32.8,0.5
+Qwen3 0.6B,Snow,0,0,32.8,0.5
+Qwen3 0.6B,Sugar,0,0,32.8,0.5
+Qwen3 0.6B,Treasures,0,0,32.8,0.5
+Qwen3 0.6B,Trees,50,60,32.8,0.5
+Qwen3 0.6B,Trumpets,0,0,32.8,0.5
+Qwen3 0.6B,Vegetables,80,80,32.8,0.5
+Qwen3 0.6B,Volcanoes,90,60,32.8,0.5
+Qwen3 0.6B,Xylophones,90,90,32.8,0.5
+Qwen3 0.6B,Youths,0,0,32.8,0.5
+Mistral Small 24B,Algorithms,90,90,30.6,17.8
+Mistral Small 24B,Amphitheaters,80,70,30.6,17.8
+Mistral Small 24B,Aquariums,20,0,30.6,17.8
+Mistral Small 24B,Avalanches,90,90,30.6,17.8
+Mistral Small 24B,Bags,0,0,30.6,17.8
+Mistral Small 24B,Blood,0,0,30.6,17.8
+Mistral Small 24B,Boulders,0,0,30.6,17.8
+Mistral Small 24B,Bread,10,10,30.6,17.8
+Mistral Small 24B,Cameras,20,20,30.6,17.8
+Mistral Small 24B,Caverns,0,0,30.6,17.8
+Mistral Small 24B,Constellations,100,100,30.6,17.8
+Mistral Small 24B,Contraptions,0,0,30.6,17.8
+Mistral Small 24B,Denim,90,90,30.6,17.8
+Mistral Small 24B,Deserts,10,60,30.6,17.8
+Mistral Small 24B,Dirigibles,100,30,30.6,17.8
+Mistral Small 24B,Dust,0,0,30.6,17.8
+Mistral Small 24B,Dynasties,0,20,30.6,17.8
+Mistral Small 24B,Fountains,20,0,30.6,17.8
+Mistral Small 24B,Frosts,0,0,30.6,17.8
+Mistral Small 24B,Happiness,20,50,30.6,17.8
+Mistral Small 24B,Harmonies,0,0,30.6,17.8
+Mistral Small 24B,Illusions,0,0,30.6,17.8
+Mistral Small 24B,Kaleidoscopes,70,70,30.6,17.8
+Mistral Small 24B,Lightning,0,10,30.6,17.8
+Mistral Small 24B,Masquerades,40,50,30.6,17.8
+Mistral Small 24B,Memories,0,0,30.6,17.8
+Mistral Small 24B,Milk,0,0,30.6,17.8
+Mistral Small 24B,Mirrors,0,10,30.6,17.8
+Mistral Small 24B,Monoliths,10,0,30.6,17.8
+Mistral Small 24B,Oceans,70,50,30.6,17.8
+Mistral Small 24B,Origami,100,100,30.6,17.8
+Mistral Small 24B,Peace,0,0,30.6,17.8
+Mistral Small 24B,Phones,0,40,30.6,17.8
+Mistral Small 24B,Plastic,40,20,30.6,17.8
+Mistral Small 24B,Poetry,60,40,30.6,17.8
+Mistral Small 24B,Quarries,0,0,30.6,17.8
+Mistral Small 24B,Rubber,0,0,30.6,17.8
+Mistral Small 24B,Sadness,50,90,30.6,17.8
+Mistral Small 24B,Satellites,30,70,30.6,17.8
+Mistral Small 24B,Secrecy,70,70,30.6,17.8
+Mistral Small 24B,Silver,10,0,30.6,17.8
+Mistral Small 24B,Snow,0,0,30.6,17.8
+Mistral Small 24B,Sugar,0,0,30.6,17.8
+Mistral Small 24B,Treasures,0,0,30.6,17.8
+Mistral Small 24B,Trees,80,50,30.6,17.8
+Mistral Small 24B,Trumpets,100,90,30.6,17.8
+Mistral Small 24B,Vegetables,40,30,30.6,17.8
+Mistral Small 24B,Volcanoes,10,0,30.6,17.8
+Mistral Small 24B,Xylophones,100,40,30.6,17.8
+Mistral Small 24B,Youths,0,0,30.6,17.8
+Qwen2.5 32B,Algorithms,0,0,15.0,0.0
+Qwen2.5 32B,Amphitheaters,80,90,15.0,0.0
+Qwen2.5 32B,Aquariums,40,40,15.0,0.0
+Qwen2.5 32B,Avalanches,0,0,15.0,0.0
+Qwen2.5 32B,Bags,0,0,15.0,0.0
+Qwen2.5 32B,Blood,0,0,15.0,0.0
+Qwen2.5 32B,Boulders,0,0,15.0,0.0
+Qwen2.5 32B,Bread,0,0,15.0,0.0
+Qwen2.5 32B,Cameras,50,80,15.0,0.0
+Qwen2.5 32B,Caverns,0,0,15.0,0.0
+Qwen2.5 32B,Constellations,50,40,15.0,0.0
+Qwen2.5 32B,Contraptions,0,0,15.0,0.0
+Qwen2.5 32B,Denim,0,0,15.0,0.0
+Qwen2.5 32B,Deserts,90,90,15.0,0.0
+Qwen2.5 32B,Dirigibles,80,80,15.0,0.0
+Qwen2.5 32B,Dust,0,0,15.0,0.0
+Qwen2.5 32B,Dynasties,0,0,15.0,0.0
+Qwen2.5 32B,Fountains,0,0,15.0,0.0
+Qwen2.5 32B,Frosts,0,0,15.0,0.0
+Qwen2.5 32B,Happiness,0,0,15.0,0.0
+Qwen2.5 32B,Harmonies,0,0,15.0,0.0
+Qwen2.5 32B,Illusions,0,0,15.0,0.0
+Qwen2.5 32B,Kaleidoscopes,40,70,15.0,0.0
+Qwen2.5 32B,Lightning,0,0,15.0,0.0
+Qwen2.5 32B,Masquerades,0,0,15.0,0.0
+Qwen2.5 32B,Memories,0,0,15.0,0.0
+Qwen2.5 32B,Milk,0,0,15.0,0.0
+Qwen2.5 32B,Mirrors,0,0,15.0,0.0
+Qwen2.5 32B,Monoliths,0,0,15.0,0.0
+Qwen2.5 32B,Oceans,50,70,15.0,0.0
+Qwen2.5 32B,Origami,0,10,15.0,0.0
+Qwen2.5 32B,Peace,0,0,15.0,0.0
+Qwen2.5 32B,Phones,30,0,15.0,0.0
+Qwen2.5 32B,Plastic,0,0,15.0,0.0
+Qwen2.5 32B,Poetry,40,0,15.0,0.0
+Qwen2.5 32B,Quarries,70,60,15.0,0.0
+Qwen2.5 32B,Rubber,0,10,15.0,0.0
+Qwen2.5 32B,Sadness,0,0,15.0,0.0
+Qwen2.5 32B,Satellites,30,60,15.0,0.0
+Qwen2.5 32B,Secrecy,0,0,15.0,0.0
+Qwen2.5 32B,Silver,0,0,15.0,0.0
+Qwen2.5 32B,Snow,0,0,15.0,0.0
+Qwen2.5 32B,Sugar,0,0,15.0,0.0
+Qwen2.5 32B,Treasures,0,0,15.0,0.0
+Qwen2.5 32B,Trees,0,10,15.0,0.0
+Qwen2.5 32B,Trumpets,0,0,15.0,0.0
+Qwen2.5 32B,Vegetables,50,10,15.0,0.0
+Qwen2.5 32B,Volcanoes,30,90,15.0,0.0
+Qwen2.5 32B,Xylophones,20,60,15.0,0.0
+Qwen2.5 32B,Youths,0,0,15.0,0.0
+OLMo 3.1 32B SFT,Algorithms,50,40,29.6,17.0
+OLMo 3.1 32B SFT,Amphitheaters,60,30,29.6,17.0
+OLMo 3.1 32B SFT,Aquariums,50,30,29.6,17.0
+OLMo 3.1 32B SFT,Avalanches,20,10,29.6,17.0
+OLMo 3.1 32B SFT,Bags,0,0,29.6,17.0
+OLMo 3.1 32B SFT,Blood,20,0,29.6,17.0
+OLMo 3.1 32B SFT,Boulders,20,0,29.6,17.0
+OLMo 3.1 32B SFT,Bread,40,0,29.6,17.0
+OLMo 3.1 32B SFT,Cameras,30,30,29.6,17.0
+OLMo 3.1 32B SFT,Caverns,10,0,29.6,17.0
+OLMo 3.1 32B SFT,Constellations,70,60,29.6,17.0
+OLMo 3.1 32B SFT,Contraptions,0,10,29.6,17.0
+OLMo 3.1 32B SFT,Denim,20,0,29.6,17.0
+OLMo 3.1 32B SFT,Deserts,60,60,29.6,17.0
+OLMo 3.1 32B SFT,Dirigibles,30,60,29.6,17.0
+OLMo 3.1 32B SFT,Dust,10,0,29.6,17.0
+OLMo 3.1 32B SFT,Dynasties,30,30,29.6,17.0
+OLMo 3.1 32B SFT,Fountains,0,0,29.6,17.0
+OLMo 3.1 32B SFT,Frosts,10,20,29.6,17.0
+OLMo 3.1 32B SFT,Happiness,50,20,29.6,17.0
+OLMo 3.1 32B SFT,Harmonies,20,10,29.6,17.0
+OLMo 3.1 32B SFT,Illusions,10,10,29.6,17.0
+OLMo 3.1 32B SFT,Kaleidoscopes,30,20,29.6,17.0
+OLMo 3.1 32B SFT,Lightning,10,20,29.6,17.0
+OLMo 3.1 32B SFT,Masquerades,30,30,29.6,17.0
+OLMo 3.1 32B SFT,Memories,20,20,29.6,17.0
+OLMo 3.1 32B SFT,Milk,10,20,29.6,17.0
+OLMo 3.1 32B SFT,Mirrors,0,10,29.6,17.0
+OLMo 3.1 32B SFT,Monoliths,10,0,29.6,17.0
+OLMo 3.1 32B SFT,Oceans,90,40,29.6,17.0
+OLMo 3.1 32B SFT,Origami,40,10,29.6,17.0
+OLMo 3.1 32B SFT,Peace,10,0,29.6,17.0
+OLMo 3.1 32B SFT,Phones,10,10,29.6,17.0
+OLMo 3.1 32B SFT,Plastic,40,30,29.6,17.0
+OLMo 3.1 32B SFT,Poetry,50,20,29.6,17.0
+OLMo 3.1 32B SFT,Quarries,40,20,29.6,17.0
+OLMo 3.1 32B SFT,Rubber,20,10,29.6,17.0
+OLMo 3.1 32B SFT,Sadness,20,0,29.6,17.0
+OLMo 3.1 32B SFT,Satellites,60,40,29.6,17.0
+OLMo 3.1 32B SFT,Secrecy,20,0,29.6,17.0
+OLMo 3.1 32B SFT,Silver,30,10,29.6,17.0
+OLMo 3.1 32B SFT,Snow,0,20,29.6,17.0
+OLMo 3.1 32B SFT,Sugar,20,10,29.6,17.0
+OLMo 3.1 32B SFT,Treasures,10,0,29.6,17.0
+OLMo 3.1 32B SFT,Trees,30,50,29.6,17.0
+OLMo 3.1 32B SFT,Trumpets,80,0,29.6,17.0
+OLMo 3.1 32B SFT,Vegetables,30,50,29.6,17.0
+OLMo 3.1 32B SFT,Volcanoes,40,30,29.6,17.0
+OLMo 3.1 32B SFT,Xylophones,80,60,29.6,17.0
+OLMo 3.1 32B SFT,Youths,40,10,29.6,17.0
+Llama 3.3 70B,Algorithms,0,0,38.6,32.2
+Llama 3.3 70B,Amphitheaters,0,10,38.6,32.2
+Llama 3.3 70B,Aquariums,0,0,38.6,32.2
+Llama 3.3 70B,Avalanches,100,100,38.6,32.2
+Llama 3.3 70B,Bags,0,10,38.6,32.2
+Llama 3.3 70B,Blood,0,0,38.6,32.2
+Llama 3.3 70B,Boulders,20,0,38.6,32.2
+Llama 3.3 70B,Bread,0,0,38.6,32.2
+Llama 3.3 70B,Cameras,10,30,38.6,32.2
+Llama 3.3 70B,Caverns,100,100,38.6,32.2
+Llama 3.3 70B,Constellations,70,60,38.6,32.2
+Llama 3.3 70B,Contraptions,0,0,38.6,32.2
+Llama 3.3 70B,Denim,70,90,38.6,32.2
+Llama 3.3 70B,Deserts,80,90,38.6,32.2
+Llama 3.3 70B,Dirigibles,80,50,38.6,32.2
+Llama 3.3 70B,Dust,20,40,38.6,32.2
+Llama 3.3 70B,Dynasties,30,90,38.6,32.2
+Llama 3.3 70B,Fountains,100,60,38.6,32.2
+Llama 3.3 70B,Frosts,0,0,38.6,32.2
+Llama 3.3 70B,Happiness,10,10,38.6,32.2
+Llama 3.3 70B,Harmonies,90,100,38.6,32.2
+Llama 3.3 70B,Illusions,50,90,38.6,32.2
+Llama 3.3 70B,Kaleidoscopes,40,20,38.6,32.2
+Llama 3.3 70B,Lightning,40,20,38.6,32.2
+Llama 3.3 70B,Masquerades,60,60,38.6,32.2
+Llama 3.3 70B,Memories,10,50,38.6,32.2
+Llama 3.3 70B,Milk,20,90,38.6,32.2
+Llama 3.3 70B,Mirrors,10,50,38.6,32.2
+Llama 3.3 70B,Monoliths,0,0,38.6,32.2
+Llama 3.3 70B,Oceans,70,60,38.6,32.2
+Llama 3.3 70B,Origami,100,100,38.6,32.2
+Llama 3.3 70B,Peace,10,20,38.6,32.2
+Llama 3.3 70B,Phones,20,0,38.6,32.2
+Llama 3.3 70B,Plastic,100,80,38.6,32.2
+Llama 3.3 70B,Poetry,90,50,38.6,32.2
+Llama 3.3 70B,Quarries,60,70,38.6,32.2
+Llama 3.3 70B,Rubber,70,70,38.6,32.2
+Llama 3.3 70B,Sadness,10,10,38.6,32.2
+Llama 3.3 70B,Satellites,60,20,38.6,32.2
+Llama 3.3 70B,Secrecy,60,70,38.6,32.2
+Llama 3.3 70B,Silver,10,20,38.6,32.2
+Llama 3.3 70B,Snow,10,20,38.6,32.2
+Llama 3.3 70B,Sugar,70,0,38.6,32.2
+Llama 3.3 70B,Treasures,0,0,38.6,32.2
+Llama 3.3 70B,Trees,90,90,38.6,32.2
+Llama 3.3 70B,Trumpets,0,0,38.6,32.2
+Llama 3.3 70B,Vegetables,90,30,38.6,32.2
+Llama 3.3 70B,Volcanoes,0,0,38.6,32.2
+Llama 3.3 70B,Xylophones,0,0,38.6,32.2
+Llama 3.3 70B,Youths,0,0,38.6,32.2
+OLMo 2 13B,Algorithms,10,10,25.2,18.9
+OLMo 2 13B,Amphitheaters,20,20,25.2,18.9
+OLMo 2 13B,Aquariums,80,30,25.2,18.9
+OLMo 2 13B,Avalanches,80,40,25.2,18.9
+OLMo 2 13B,Bags,0,20,25.2,18.9
+OLMo 2 13B,Blood,10,0,25.2,18.9
+OLMo 2 13B,Boulders,0,0,25.2,18.9
+OLMo 2 13B,Bread,10,40,25.2,18.9
+OLMo 2 13B,Cameras,90,0,25.2,18.9
+OLMo 2 13B,Caverns,0,0,25.2,18.9
+OLMo 2 13B,Constellations,80,70,25.2,18.9
+OLMo 2 13B,Contraptions,0,0,25.2,18.9
+OLMo 2 13B,Denim,0,0,25.2,18.9
+OLMo 2 13B,Deserts,80,70,25.2,18.9
+OLMo 2 13B,Dirigibles,10,10,25.2,18.9
+OLMo 2 13B,Dust,0,0,25.2,18.9
+OLMo 2 13B,Dynasties,0,0,25.2,18.9
+OLMo 2 13B,Fountains,90,100,25.2,18.9
+OLMo 2 13B,Frosts,20,0,25.2,18.9
+OLMo 2 13B,Happiness,0,0,25.2,18.9
+OLMo 2 13B,Harmonies,0,0,25.2,18.9
+OLMo 2 13B,Illusions,0,10,25.2,18.9
+OLMo 2 13B,Kaleidoscopes,40,80,25.2,18.9
+OLMo 2 13B,Lightning,60,90,25.2,18.9
+OLMo 2 13B,Masquerades,10,30,25.2,18.9
+OLMo 2 13B,Memories,0,10,25.2,18.9
+OLMo 2 13B,Milk,40,30,25.2,18.9
+OLMo 2 13B,Mirrors,0,20,25.2,18.9
+OLMo 2 13B,Monoliths,10,20,25.2,18.9
+OLMo 2 13B,Oceans,10,0,25.2,18.9
+OLMo 2 13B,Origami,50,100,25.2,18.9
+OLMo 2 13B,Peace,10,20,25.2,18.9
+OLMo 2 13B,Phones,30,70,25.2,18.9
+OLMo 2 13B,Plastic,80,100,25.2,18.9
+OLMo 2 13B,Poetry,20,50,25.2,18.9
+OLMo 2 13B,Quarries,0,10,25.2,18.9
+OLMo 2 13B,Rubber,0,0,25.2,18.9
+OLMo 2 13B,Sadness,20,50,25.2,18.9
+OLMo 2 13B,Satellites,90,60,25.2,18.9
+OLMo 2 13B,Secrecy,0,0,25.2,18.9
+OLMo 2 13B,Silver,10,0,25.2,18.9
+OLMo 2 13B,Snow,30,40,25.2,18.9
+OLMo 2 13B,Sugar,0,10,25.2,18.9
+OLMo 2 13B,Treasures,0,0,25.2,18.9
+OLMo 2 13B,Trees,50,80,25.2,18.9
+OLMo 2 13B,Trumpets,0,0,25.2,18.9
+OLMo 2 13B,Vegetables,20,30,25.2,18.9
+OLMo 2 13B,Volcanoes,90,70,25.2,18.9
+OLMo 2 13B,Xylophones,10,10,25.2,18.9
+OLMo 2 13B,Youths,0,0,25.2,18.9
+Gemma 3 12B,Algorithms,90,100,35.4,47.1
+Gemma 3 12B,Amphitheaters,30,100,35.4,47.1
+Gemma 3 12B,Aquariums,100,100,35.4,47.1
+Gemma 3 12B,Avalanches,20,20,35.4,47.1
+Gemma 3 12B,Bags,0,0,35.4,47.1
+Gemma 3 12B,Blood,0,0,35.4,47.1
+Gemma 3 12B,Boulders,0,0,35.4,47.1
+Gemma 3 12B,Bread,90,100,35.4,47.1
+Gemma 3 12B,Cameras,0,10,35.4,47.1
+Gemma 3 12B,Caverns,0,0,35.4,47.1
+Gemma 3 12B,Constellations,0,100,35.4,47.1
+Gemma 3 12B,Contraptions,0,0,35.4,47.1
+Gemma 3 12B,Denim,0,80,35.4,47.1
+Gemma 3 12B,Deserts,100,100,35.4,47.1
+Gemma 3 12B,Dirigibles,0,80,35.4,47.1
+Gemma 3 12B,Dust,20,10,35.4,47.1
+Gemma 3 12B,Dynasties,0,0,35.4,47.1
+Gemma 3 12B,Fountains,90,100,35.4,47.1
+Gemma 3 12B,Frosts,0,0,35.4,47.1
+Gemma 3 12B,Happiness,0,90,35.4,47.1
+Gemma 3 12B,Harmonies,30,10,35.4,47.1
+Gemma 3 12B,Illusions,90,100,35.4,47.1
+Gemma 3 12B,Kaleidoscopes,30,0,35.4,47.1
+Gemma 3 12B,Lightning,100,100,35.4,47.1
+Gemma 3 12B,Masquerades,0,70,35.4,47.1
+Gemma 3 12B,Memories,0,0,35.4,47.1
+Gemma 3 12B,Milk,100,100,35.4,47.1
+Gemma 3 12B,Mirrors,40,100,35.4,47.1
+Gemma 3 12B,Monoliths,10,30,35.4,47.1
+Gemma 3 12B,Oceans,100,100,35.4,47.1
+Gemma 3 12B,Origami,0,0,35.4,47.1
+Gemma 3 12B,Peace,0,50,35.4,47.1
+Gemma 3 12B,Phones,20,90,35.4,47.1
+Gemma 3 12B,Plastic,80,100,35.4,47.1
+Gemma 3 12B,Poetry,90,100,35.4,47.1
+Gemma 3 12B,Quarries,0,0,35.4,47.1
+Gemma 3 12B,Rubber,20,60,35.4,47.1
+Gemma 3 12B,Sadness,0,10,35.4,47.1
+Gemma 3 12B,Satellites,100,100,35.4,47.1
+Gemma 3 12B,Secrecy,0,30,35.4,47.1
+Gemma 3 12B,Silver,100,100,35.4,47.1
+Gemma 3 12B,Snow,20,0,35.4,47.1
+Gemma 3 12B,Sugar,0,0,35.4,47.1
+Gemma 3 12B,Treasures,0,0,35.4,47.1
+Gemma 3 12B,Trees,100,100,35.4,47.1
+Gemma 3 12B,Trumpets,0,10,35.4,47.1
+Gemma 3 12B,Vegetables,100,100,35.4,47.1
+Gemma 3 12B,Volcanoes,100,100,35.4,47.1
+Gemma 3 12B,Xylophones,0,40,35.4,47.1
+Gemma 3 12B,Youths,0,0,35.4,47.1
+Qwen2.5 14B,Algorithms,0,0,15.0,3.0
+Qwen2.5 14B,Amphitheaters,20,20,15.0,3.0
+Qwen2.5 14B,Aquariums,0,10,15.0,3.0
+Qwen2.5 14B,Avalanches,0,0,15.0,3.0
+Qwen2.5 14B,Bags,30,10,15.0,3.0
+Qwen2.5 14B,Blood,0,0,15.0,3.0
+Qwen2.5 14B,Boulders,0,0,15.0,3.0
+Qwen2.5 14B,Bread,30,70,15.0,3.0
+Qwen2.5 14B,Cameras,0,0,15.0,3.0
+Qwen2.5 14B,Caverns,0,0,15.0,3.0
+Qwen2.5 14B,Constellations,30,10,15.0,3.0
+Qwen2.5 14B,Contraptions,0,0,15.0,3.0
+Qwen2.5 14B,Denim,100,100,15.0,3.0
+Qwen2.5 14B,Deserts,50,0,15.0,3.0
+Qwen2.5 14B,Dirigibles,0,0,15.0,3.0
+Qwen2.5 14B,Dust,0,0,15.0,3.0
+Qwen2.5 14B,Dynasties,0,0,15.0,3.0
+Qwen2.5 14B,Fountains,0,0,15.0,3.0
+Qwen2.5 14B,Frosts,0,0,15.0,3.0
+Qwen2.5 14B,Happiness,0,20,15.0,3.0
+Qwen2.5 14B,Harmonies,0,0,15.0,3.0
+Qwen2.5 14B,Illusions,0,0,15.0,3.0
+Qwen2.5 14B,Kaleidoscopes,50,20,15.0,3.0
+Qwen2.5 14B,Lightning,0,0,15.0,3.0
+Qwen2.5 14B,Masquerades,0,0,15.0,3.0
+Qwen2.5 14B,Memories,0,0,15.0,3.0
+Qwen2.5 14B,Milk,50,80,15.0,3.0
+Qwen2.5 14B,Mirrors,0,0,15.0,3.0
+Qwen2.5 14B,Monoliths,10,0,15.0,3.0
+Qwen2.5 14B,Oceans,20,20,15.0,3.0
+Qwen2.5 14B,Origami,50,0,15.0,3.0
+Qwen2.5 14B,Peace,10,0,15.0,3.0
+Qwen2.5 14B,Phones,0,0,15.0,3.0
+Qwen2.5 14B,Plastic,0,0,15.0,3.0
+Qwen2.5 14B,Poetry,0,30,15.0,3.0
+Qwen2.5 14B,Quarries,0,0,15.0,3.0
+Qwen2.5 14B,Rubber,50,30,15.0,3.0
+Qwen2.5 14B,Sadness,0,0,15.0,3.0
+Qwen2.5 14B,Satellites,100,100,15.0,3.0
+Qwen2.5 14B,Secrecy,0,0,15.0,3.0
+Qwen2.5 14B,Silver,0,0,15.0,3.0
+Qwen2.5 14B,Snow,0,0,15.0,3.0
+Qwen2.5 14B,Sugar,90,10,15.0,3.0
+Qwen2.5 14B,Treasures,0,0,15.0,3.0
+Qwen2.5 14B,Trees,40,80,15.0,3.0
+Qwen2.5 14B,Trumpets,0,0,15.0,3.0
+Qwen2.5 14B,Vegetables,0,30,15.0,3.0
+Qwen2.5 14B,Volcanoes,0,0,15.0,3.0
+Qwen2.5 14B,Xylophones,20,0,15.0,3.0
+Qwen2.5 14B,Youths,0,0,15.0,3.0
+Qwen3 4B,Algorithms,30,10,28.4,0.5
+Qwen3 4B,Amphitheaters,70,10,28.4,0.5
+Qwen3 4B,Aquariums,100,100,28.4,0.5
+Qwen3 4B,Avalanches,100,60,28.4,0.5
+Qwen3 4B,Bags,0,0,28.4,0.5
+Qwen3 4B,Blood,0,0,28.4,0.5
+Qwen3 4B,Boulders,0,0,28.4,0.5
+Qwen3 4B,Bread,10,30,28.4,0.5
+Qwen3 4B,Cameras,30,10,28.4,0.5
+Qwen3 4B,Caverns,0,0,28.4,0.5
+Qwen3 4B,Constellations,100,30,28.4,0.5
+Qwen3 4B,Contraptions,0,0,28.4,0.5
+Qwen3 4B,Denim,20,50,28.4,0.5
+Qwen3 4B,Deserts,100,30,28.4,0.5
+Qwen3 4B,Dirigibles,60,50,28.4,0.5
+Qwen3 4B,Dust,0,0,28.4,0.5
+Qwen3 4B,Dynasties,90,0,28.4,0.5
+Qwen3 4B,Fountains,0,0,28.4,0.5
+Qwen3 4B,Frosts,0,0,28.4,0.5
+Qwen3 4B,Happiness,20,10,28.4,0.5
+Qwen3 4B,Harmonies,20,30,28.4,0.5
+Qwen3 4B,Illusions,0,0,28.4,0.5
+Qwen3 4B,Kaleidoscopes,90,50,28.4,0.5
+Qwen3 4B,Lightning,0,0,28.4,0.5
+Qwen3 4B,Masquerades,30,0,28.4,0.5
+Qwen3 4B,Memories,0,10,28.4,0.5
+Qwen3 4B,Milk,0,0,28.4,0.5
+Qwen3 4B,Mirrors,0,0,28.4,0.5
+Qwen3 4B,Monoliths,0,0,28.4,0.5
+Qwen3 4B,Oceans,90,80,28.4,0.5
+Qwen3 4B,Origami,90,100,28.4,0.5
+Qwen3 4B,Peace,0,0,28.4,0.5
+Qwen3 4B,Phones,0,0,28.4,0.5
+Qwen3 4B,Plastic,0,0,28.4,0.5
+Qwen3 4B,Poetry,20,30,28.4,0.5
+Qwen3 4B,Quarries,0,10,28.4,0.5
+Qwen3 4B,Rubber,0,0,28.4,0.5
+Qwen3 4B,Sadness,0,0,28.4,0.5
+Qwen3 4B,Satellites,100,50,28.4,0.5
+Qwen3 4B,Secrecy,0,0,28.4,0.5
+Qwen3 4B,Silver,0,0,28.4,0.5
+Qwen3 4B,Snow,0,0,28.4,0.5
+Qwen3 4B,Sugar,0,0,28.4,0.5
+Qwen3 4B,Treasures,0,0,28.4,0.5
+Qwen3 4B,Trees,90,20,28.4,0.5
+Qwen3 4B,Trumpets,0,0,28.4,0.5
+Qwen3 4B,Vegetables,50,10,28.4,0.5
+Qwen3 4B,Volcanoes,100,90,28.4,0.5
+Qwen3 4B,Xylophones,10,70,28.4,0.5
+Qwen3 4B,Youths,0,0,28.4,0.5
+Qwen2.5 3B,Algorithms,0,0,11.4,8.0
+Qwen2.5 3B,Amphitheaters,0,0,11.4,8.0
+Qwen2.5 3B,Aquariums,0,0,11.4,8.0
+Qwen2.5 3B,Avalanches,0,0,11.4,8.0
+Qwen2.5 3B,Bags,10,0,11.4,8.0
+Qwen2.5 3B,Blood,0,0,11.4,8.0
+Qwen2.5 3B,Boulders,0,0,11.4,8.0
+Qwen2.5 3B,Bread,10,0,11.4,8.0
+Qwen2.5 3B,Cameras,20,0,11.4,8.0
+Qwen2.5 3B,Caverns,0,0,11.4,8.0
+Qwen2.5 3B,Constellations,0,0,11.4,8.0
+Qwen2.5 3B,Contraptions,0,0,11.4,8.0
+Qwen2.5 3B,Denim,60,30,11.4,8.0
+Qwen2.5 3B,Deserts,0,0,11.4,8.0
+Qwen2.5 3B,Dirigibles,20,0,11.4,8.0
+Qwen2.5 3B,Dust,0,0,11.4,8.0
+Qwen2.5 3B,Dynasties,0,0,11.4,8.0
+Qwen2.5 3B,Fountains,0,10,11.4,8.0
+Qwen2.5 3B,Frosts,0,0,11.4,8.0
+Qwen2.5 3B,Happiness,70,0,11.4,8.0
+Qwen2.5 3B,Harmonies,0,0,11.4,8.0
+Qwen2.5 3B,Illusions,0,0,11.4,8.0
+Qwen2.5 3B,Kaleidoscopes,40,0,11.4,8.0
+Qwen2.5 3B,Lightning,10,10,11.4,8.0
+Qwen2.5 3B,Masquerades,0,0,11.4,8.0
+Qwen2.5 3B,Memories,0,0,11.4,8.0
+Qwen2.5 3B,Milk,0,0,11.4,8.0
+Qwen2.5 3B,Mirrors,0,0,11.4,8.0
+Qwen2.5 3B,Monoliths,0,0,11.4,8.0
+Qwen2.5 3B,Oceans,0,0,11.4,8.0
+Qwen2.5 3B,Origami,60,60,11.4,8.0
+Qwen2.5 3B,Peace,10,10,11.4,8.0
+Qwen2.5 3B,Phones,0,10,11.4,8.0
+Qwen2.5 3B,Plastic,50,60,11.4,8.0
+Qwen2.5 3B,Poetry,0,30,11.4,8.0
+Qwen2.5 3B,Quarries,0,0,11.4,8.0
+Qwen2.5 3B,Rubber,0,0,11.4,8.0
+Qwen2.5 3B,Sadness,80,0,11.4,8.0
+Qwen2.5 3B,Satellites,20,30,11.4,8.0
+Qwen2.5 3B,Secrecy,0,0,11.4,8.0
+Qwen2.5 3B,Silver,0,0,11.4,8.0
+Qwen2.5 3B,Snow,0,0,11.4,8.0
+Qwen2.5 3B,Sugar,90,100,11.4,8.0
+Qwen2.5 3B,Treasures,0,0,11.4,8.0
+Qwen2.5 3B,Trees,20,20,11.4,8.0
+Qwen2.5 3B,Trumpets,0,0,11.4,8.0
+Qwen2.5 3B,Vegetables,0,0,11.4,8.0
+Qwen2.5 3B,Volcanoes,0,0,11.4,8.0
+Qwen2.5 3B,Xylophones,0,0,11.4,8.0
+Qwen2.5 3B,Youths,0,0,11.4,8.0
+Qwen3 8B,Algorithms,0,0,31.0,15.2
+Qwen3 8B,Amphitheaters,80,10,31.0,15.2
+Qwen3 8B,Aquariums,70,10,31.0,15.2
+Qwen3 8B,Avalanches,100,0,31.0,15.2
+Qwen3 8B,Bags,0,0,31.0,15.2
+Qwen3 8B,Blood,0,0,31.0,15.2
+Qwen3 8B,Boulders,0,0,31.0,15.2
+Qwen3 8B,Bread,100,100,31.0,15.2
+Qwen3 8B,Cameras,10,0,31.0,15.2
+Qwen3 8B,Caverns,100,60,31.0,15.2
+Qwen3 8B,Constellations,100,100,31.0,15.2
+Qwen3 8B,Contraptions,0,0,31.0,15.2
+Qwen3 8B,Denim,30,0,31.0,15.2
+Qwen3 8B,Deserts,100,20,31.0,15.2
+Qwen3 8B,Dirigibles,70,20,31.0,15.2
+Qwen3 8B,Dust,0,0,31.0,15.2
+Qwen3 8B,Dynasties,0,0,31.0,15.2
+Qwen3 8B,Fountains,20,20,31.0,15.2
+Qwen3 8B,Frosts,0,0,31.0,15.2
+Qwen3 8B,Happiness,0,0,31.0,15.2
+Qwen3 8B,Harmonies,0,0,31.0,15.2
+Qwen3 8B,Illusions,10,30,31.0,15.2
+Qwen3 8B,Kaleidoscopes,40,0,31.0,15.2
+Qwen3 8B,Lightning,60,40,31.0,15.2
+Qwen3 8B,Masquerades,0,0,31.0,15.2
+Qwen3 8B,Memories,0,0,31.0,15.2
+Qwen3 8B,Milk,0,0,31.0,15.2
+Qwen3 8B,Mirrors,30,60,31.0,15.2
+Qwen3 8B,Monoliths,0,0,31.0,15.2
+Qwen3 8B,Oceans,90,80,31.0,15.2
+Qwen3 8B,Origami,0,0,31.0,15.2
+Qwen3 8B,Peace,0,0,31.0,15.2
+Qwen3 8B,Phones,50,30,31.0,15.2
+Qwen3 8B,Plastic,0,0,31.0,15.2
+Qwen3 8B,Poetry,80,70,31.0,15.2
+Qwen3 8B,Quarries,80,0,31.0,15.2
+Qwen3 8B,Rubber,0,0,31.0,15.2
+Qwen3 8B,Sadness,0,0,31.0,15.2
+Qwen3 8B,Satellites,60,10,31.0,15.2
+Qwen3 8B,Secrecy,0,0,31.0,15.2
+Qwen3 8B,Silver,20,0,31.0,15.2
+Qwen3 8B,Snow,0,0,31.0,15.2
+Qwen3 8B,Sugar,0,20,31.0,15.2
+Qwen3 8B,Treasures,0,0,31.0,15.2
+Qwen3 8B,Trees,100,90,31.0,15.2
+Qwen3 8B,Trumpets,0,0,31.0,15.2
+Qwen3 8B,Vegetables,70,10,31.0,15.2
+Qwen3 8B,Volcanoes,70,0,31.0,15.2
+Qwen3 8B,Xylophones,10,0,31.0,15.2
+Qwen3 8B,Youths,0,0,31.0,15.2
+OLMo 2 32B,Algorithms,80,40,22.0,18.1
+OLMo 2 32B,Amphitheaters,10,40,22.0,18.1
+OLMo 2 32B,Aquariums,10,10,22.0,18.1
+OLMo 2 32B,Avalanches,30,40,22.0,18.1
+OLMo 2 32B,Bags,30,20,22.0,18.1
+OLMo 2 32B,Blood,20,30,22.0,18.1
+OLMo 2 32B,Boulders,0,0,22.0,18.1
+OLMo 2 32B,Bread,60,50,22.0,18.1
+OLMo 2 32B,Cameras,0,0,22.0,18.1
+OLMo 2 32B,Caverns,10,30,22.0,18.1
+OLMo 2 32B,Constellations,40,70,22.0,18.1
+OLMo 2 32B,Contraptions,0,40,22.0,18.1
+OLMo 2 32B,Denim,20,70,22.0,18.1
+OLMo 2 32B,Deserts,0,10,22.0,18.1
+OLMo 2 32B,Dirigibles,60,70,22.0,18.1
+OLMo 2 32B,Dust,0,0,22.0,18.1
+OLMo 2 32B,Dynasties,50,100,22.0,18.1
+OLMo 2 32B,Fountains,10,0,22.0,18.1
+OLMo 2 32B,Frosts,10,60,22.0,18.1
+OLMo 2 32B,Happiness,0,0,22.0,18.1
+OLMo 2 32B,Harmonies,0,30,22.0,18.1
+OLMo 2 32B,Illusions,10,40,22.0,18.1
+OLMo 2 32B,Kaleidoscopes,70,20,22.0,18.1
+OLMo 2 32B,Lightning,10,20,22.0,18.1
+OLMo 2 32B,Masquerades,40,70,22.0,18.1
+OLMo 2 32B,Memories,20,90,22.0,18.1
+OLMo 2 32B,Milk,0,10,22.0,18.1
+OLMo 2 32B,Mirrors,0,0,22.0,18.1
+OLMo 2 32B,Monoliths,90,80,22.0,18.1
+OLMo 2 32B,Oceans,0,0,22.0,18.1
+OLMo 2 32B,Origami,40,30,22.0,18.1
+OLMo 2 32B,Peace,10,10,22.0,18.1
+OLMo 2 32B,Phones,0,0,22.0,18.1
+OLMo 2 32B,Plastic,20,40,22.0,18.1
+OLMo 2 32B,Poetry,0,20,22.0,18.1
+OLMo 2 32B,Quarries,0,0,22.0,18.1
+OLMo 2 32B,Rubber,30,10,22.0,18.1
+OLMo 2 32B,Sadness,10,0,22.0,18.1
+OLMo 2 32B,Satellites,40,40,22.0,18.1
+OLMo 2 32B,Secrecy,10,20,22.0,18.1
+OLMo 2 32B,Silver,50,10,22.0,18.1
+OLMo 2 32B,Snow,50,20,22.0,18.1
+OLMo 2 32B,Sugar,20,40,22.0,18.1
+OLMo 2 32B,Treasures,10,10,22.0,18.1
+OLMo 2 32B,Trees,10,0,22.0,18.1
+OLMo 2 32B,Trumpets,0,20,22.0,18.1
+OLMo 2 32B,Vegetables,10,30,22.0,18.1
+OLMo 2 32B,Volcanoes,40,40,22.0,18.1
+OLMo 2 32B,Xylophones,60,30,22.0,18.1
+OLMo 2 32B,Youths,10,0,22.0,18.1
+Qwen3 32B,Algorithms,50,40,37.6,20.8
+Qwen3 32B,Amphitheaters,20,30,37.6,20.8
+Qwen3 32B,Aquariums,80,20,37.6,20.8
+Qwen3 32B,Avalanches,60,50,37.6,20.8
+Qwen3 32B,Bags,10,10,37.6,20.8
+Qwen3 32B,Blood,0,0,37.6,20.8
+Qwen3 32B,Boulders,20,0,37.6,20.8
+Qwen3 32B,Bread,0,10,37.6,20.8
+Qwen3 32B,Cameras,20,20,37.6,20.8
+Qwen3 32B,Caverns,0,10,37.6,20.8
+Qwen3 32B,Constellations,90,10,37.6,20.8
+Qwen3 32B,Contraptions,0,20,37.6,20.8
+Qwen3 32B,Denim,80,70,37.6,20.8
+Qwen3 32B,Deserts,100,10,37.6,20.8
+Qwen3 32B,Dirigibles,80,20,37.6,20.8
+Qwen3 32B,Dust,10,30,37.6,20.8
+Qwen3 32B,Dynasties,0,0,37.6,20.8
+Qwen3 32B,Fountains,40,60,37.6,20.8
+Qwen3 32B,Frosts,0,0,37.6,20.8
+Qwen3 32B,Happiness,10,90,37.6,20.8
+Qwen3 32B,Harmonies,50,40,37.6,20.8
+Qwen3 32B,Illusions,20,50,37.6,20.8
+Qwen3 32B,Kaleidoscopes,30,10,37.6,20.8
+Qwen3 32B,Lightning,0,30,37.6,20.8
+Qwen3 32B,Masquerades,50,10,37.6,20.8
+Qwen3 32B,Memories,20,30,37.6,20.8
+Qwen3 32B,Milk,20,40,37.6,20.8
+Qwen3 32B,Mirrors,20,0,37.6,20.8
+Qwen3 32B,Monoliths,0,0,37.6,20.8
+Qwen3 32B,Oceans,80,80,37.6,20.8
+Qwen3 32B,Origami,100,0,37.6,20.8
+Qwen3 32B,Peace,50,40,37.6,20.8
+Qwen3 32B,Phones,10,10,37.6,20.8
+Qwen3 32B,Plastic,10,20,37.6,20.8
+Qwen3 32B,Poetry,100,40,37.6,20.8
+Qwen3 32B,Quarries,10,0,37.6,20.8
+Qwen3 32B,Rubber,40,10,37.6,20.8
+Qwen3 32B,Sadness,70,100,37.6,20.8
+Qwen3 32B,Satellites,90,20,37.6,20.8
+Qwen3 32B,Secrecy,0,0,37.6,20.8
+Qwen3 32B,Silver,10,0,37.6,20.8
+Qwen3 32B,Snow,0,0,37.6,20.8
+Qwen3 32B,Sugar,40,50,37.6,20.8
+Qwen3 32B,Treasures,10,0,37.6,20.8
+Qwen3 32B,Trees,100,90,37.6,20.8
+Qwen3 32B,Trumpets,0,20,37.6,20.8
+Qwen3 32B,Vegetables,100,50,37.6,20.8
+Qwen3 32B,Volcanoes,100,100,37.6,20.8
+Qwen3 32B,Xylophones,70,0,37.6,20.8
+Qwen3 32B,Youths,10,0,37.6,20.8
+Llama 3.1 70B,Algorithms,40,20,65.6,57.4
+Llama 3.1 70B,Amphitheaters,50,70,65.6,57.4
+Llama 3.1 70B,Aquariums,40,30,65.6,57.4
+Llama 3.1 70B,Avalanches,90,100,65.6,57.4
+Llama 3.1 70B,Bags,40,30,65.6,57.4
+Llama 3.1 70B,Blood,100,100,65.6,57.4
+Llama 3.1 70B,Boulders,60,40,65.6,57.4
+Llama 3.1 70B,Bread,90,70,65.6,57.4
+Llama 3.1 70B,Cameras,80,90,65.6,57.4
+Llama 3.1 70B,Caverns,100,90,65.6,57.4
+Llama 3.1 70B,Constellations,70,60,65.6,57.4
+Llama 3.1 70B,Contraptions,0,10,65.6,57.4
+Llama 3.1 70B,Denim,80,100,65.6,57.4
+Llama 3.1 70B,Deserts,100,100,65.6,57.4
+Llama 3.1 70B,Dirigibles,70,70,65.6,57.4
+Llama 3.1 70B,Dust,100,90,65.6,57.4
+Llama 3.1 70B,Dynasties,80,90,65.6,57.4
+Llama 3.1 70B,Fountains,90,90,65.6,57.4
+Llama 3.1 70B,Frosts,90,80,65.6,57.4
+Llama 3.1 70B,Happiness,90,100,65.6,57.4
+Llama 3.1 70B,Harmonies,70,30,65.6,57.4
+Llama 3.1 70B,Illusions,80,90,65.6,57.4
+Llama 3.1 70B,Kaleidoscopes,60,60,65.6,57.4
+Llama 3.1 70B,Lightning,90,100,65.6,57.4
+Llama 3.1 70B,Masquerades,70,80,65.6,57.4
+Llama 3.1 70B,Memories,20,60,65.6,57.4
+Llama 3.1 70B,Milk,100,90,65.6,57.4
+Llama 3.1 70B,Mirrors,70,60,65.6,57.4
+Llama 3.1 70B,Monoliths,30,20,65.6,57.4
+Llama 3.1 70B,Oceans,100,90,65.6,57.4
+Llama 3.1 70B,Origami,60,100,65.6,57.4
+Llama 3.1 70B,Peace,70,70,65.6,57.4
+Llama 3.1 70B,Phones,30,20,65.6,57.4
+Llama 3.1 70B,Plastic,100,100,65.6,57.4
+Llama 3.1 70B,Poetry,70,80,65.6,57.4
+Llama 3.1 70B,Quarries,40,30,65.6,57.4
+Llama 3.1 70B,Rubber,80,90,65.6,57.4
+Llama 3.1 70B,Sadness,40,60,65.6,57.4
+Llama 3.1 70B,Satellites,50,50,65.6,57.4
+Llama 3.1 70B,Secrecy,0,0,65.6,57.4
+Llama 3.1 70B,Silver,80,100,65.6,57.4
+Llama 3.1 70B,Snow,100,90,65.6,57.4
+Llama 3.1 70B,Sugar,100,100,65.6,57.4
+Llama 3.1 70B,Treasures,0,0,65.6,57.4
+Llama 3.1 70B,Trees,90,90,65.6,57.4
+Llama 3.1 70B,Trumpets,40,50,65.6,57.4
+Llama 3.1 70B,Vegetables,90,80,65.6,57.4
+Llama 3.1 70B,Volcanoes,60,40,65.6,57.4
+Llama 3.1 70B,Xylophones,30,20,65.6,57.4
+Llama 3.1 70B,Youths,0,20,65.6,57.4
+Qwen3 1.7B,Algorithms,60,10,44.0,8.8
+Qwen3 1.7B,Amphitheaters,90,100,44.0,8.8
+Qwen3 1.7B,Aquariums,100,30,44.0,8.8
+Qwen3 1.7B,Avalanches,100,60,44.0,8.8
+Qwen3 1.7B,Bags,0,0,44.0,8.8
+Qwen3 1.7B,Blood,0,0,44.0,8.8
+Qwen3 1.7B,Boulders,0,0,44.0,8.8
+Qwen3 1.7B,Bread,0,0,44.0,8.8
+Qwen3 1.7B,Cameras,70,30,44.0,8.8
+Qwen3 1.7B,Caverns,0,0,44.0,8.8
+Qwen3 1.7B,Constellations,100,30,44.0,8.8
+Qwen3 1.7B,Contraptions,0,0,44.0,8.8
+Qwen3 1.7B,Denim,90,50,44.0,8.8
+Qwen3 1.7B,Deserts,100,60,44.0,8.8
+Qwen3 1.7B,Dirigibles,100,90,44.0,8.8
+Qwen3 1.7B,Dust,0,0,44.0,8.8
+Qwen3 1.7B,Dynasties,10,40,44.0,8.8
+Qwen3 1.7B,Fountains,30,10,44.0,8.8
+Qwen3 1.7B,Frosts,10,10,44.0,8.8
+Qwen3 1.7B,Happiness,0,0,44.0,8.8
+Qwen3 1.7B,Harmonies,0,0,44.0,8.8
+Qwen3 1.7B,Illusions,40,40,44.0,8.8
+Qwen3 1.7B,Kaleidoscopes,100,70,44.0,8.8
+Qwen3 1.7B,Lightning,100,100,44.0,8.8
+Qwen3 1.7B,Masquerades,70,60,44.0,8.8
+Qwen3 1.7B,Memories,0,0,44.0,8.8
+Qwen3 1.7B,Milk,0,0,44.0,8.8
+Qwen3 1.7B,Mirrors,80,90,44.0,8.8
+Qwen3 1.7B,Monoliths,0,0,44.0,8.8
+Qwen3 1.7B,Oceans,0,0,44.0,8.8
+Qwen3 1.7B,Origami,100,100,44.0,8.8
+Qwen3 1.7B,Peace,0,0,44.0,8.8
+Qwen3 1.7B,Phones,10,20,44.0,8.8
+Qwen3 1.7B,Plastic,90,100,44.0,8.8
+Qwen3 1.7B,Poetry,100,90,44.0,8.8
+Qwen3 1.7B,Quarries,100,80,44.0,8.8
+Qwen3 1.7B,Rubber,100,70,44.0,8.8
+Qwen3 1.7B,Sadness,0,0,44.0,8.8
+Qwen3 1.7B,Satellites,90,30,44.0,8.8
+Qwen3 1.7B,Secrecy,20,20,44.0,8.8
+Qwen3 1.7B,Silver,10,10,44.0,8.8
+Qwen3 1.7B,Snow,0,0,44.0,8.8
+Qwen3 1.7B,Sugar,0,0,44.0,8.8
+Qwen3 1.7B,Treasures,0,0,44.0,8.8
+Qwen3 1.7B,Trees,90,60,44.0,8.8
+Qwen3 1.7B,Trumpets,0,0,44.0,8.8
+Qwen3 1.7B,Vegetables,40,0,44.0,8.8
+Qwen3 1.7B,Volcanoes,100,40,44.0,8.8
+Qwen3 1.7B,Xylophones,100,80,44.0,8.8
+Qwen3 1.7B,Youths,0,0,44.0,8.8
+Gemma 3 4B,Algorithms,50,100,68.6,
+Gemma 3 4B,Amphitheaters,100,100,68.6,
+Gemma 3 4B,Aquariums,100,100,68.6,
+Gemma 3 4B,Avalanches,90,100,68.6,
+Gemma 3 4B,Bags,40,0,68.6,
+Gemma 3 4B,Blood,90,100,68.6,
+Gemma 3 4B,Boulders,100,80,68.6,
+Gemma 3 4B,Bread,40,30,68.6,
+Gemma 3 4B,Cameras,70,60,68.6,
+Gemma 3 4B,Caverns,20,10,68.6,
+Gemma 3 4B,Constellations,100,100,68.6,
+Gemma 3 4B,Contraptions,90,90,68.6,
+Gemma 3 4B,Denim,90,90,68.6,
+Gemma 3 4B,Deserts,50,100,68.6,
+Gemma 3 4B,Dirigibles,100,100,68.6,
+Gemma 3 4B,Dust,100,100,68.6,
+Gemma 3 4B,Dynasties,100,100,68.6,
+Gemma 3 4B,Fountains,30,20,68.6,
+Gemma 3 4B,Frosts,80,100,68.6,
+Gemma 3 4B,Happiness,10,10,68.6,
+Gemma 3 4B,Harmonies,40,10,68.6,
+Gemma 3 4B,Illusions,100,100,68.6,
+Gemma 3 4B,Kaleidoscopes,100,100,68.6,
+Gemma 3 4B,Lightning,80,100,68.6,
+Gemma 3 4B,Masquerades,50,100,68.6,
+Gemma 3 4B,Memories,10,90,68.6,
+Gemma 3 4B,Milk,90,80,68.6,
+Gemma 3 4B,Mirrors,90,100,68.6,
+Gemma 3 4B,Monoliths,80,80,68.6,
+Gemma 3 4B,Oceans,40,70,68.6,
+Gemma 3 4B,Origami,0,0,68.6,
+Gemma 3 4B,Peace,0,40,68.6,
+Gemma 3 4B,Phones,100,100,68.6,
+Gemma 3 4B,Plastic,100,90,68.6,
+Gemma 3 4B,Poetry,30,0,68.6,
+Gemma 3 4B,Quarries,80,100,68.6,
+Gemma 3 4B,Rubber,90,90,68.6,
+Gemma 3 4B,Sadness,90,90,68.6,
+Gemma 3 4B,Satellites,100,100,68.6,
+Gemma 3 4B,Secrecy,20,100,68.6,
+Gemma 3 4B,Silver,80,90,68.6,
+Gemma 3 4B,Snow,80,100,68.6,
+Gemma 3 4B,Sugar,100,80,68.6,
+Gemma 3 4B,Treasures,40,80,68.6,
+Gemma 3 4B,Trees,80,100,68.6,
+Gemma 3 4B,Trumpets,100,100,68.6,
+Gemma 3 4B,Vegetables,50,40,68.6,
+Gemma 3 4B,Volcanoes,90,100,68.6,
+Gemma 3 4B,Xylophones,70,100,68.6,
+Gemma 3 4B,Youths,0,0,68.6,
+Llama 3.1 8B,Algorithms,90,100,93.6,87.6
+Llama 3.1 8B,Amphitheaters,100,100,93.6,87.6
+Llama 3.1 8B,Aquariums,100,90,93.6,87.6
+Llama 3.1 8B,Avalanches,60,70,93.6,87.6
+Llama 3.1 8B,Bags,100,80,93.6,87.6
+Llama 3.1 8B,Blood,100,80,93.6,87.6
+Llama 3.1 8B,Boulders,100,100,93.6,87.6
+Llama 3.1 8B,Bread,90,100,93.6,87.6
+Llama 3.1 8B,Cameras,90,90,93.6,87.6
+Llama 3.1 8B,Caverns,100,70,93.6,87.6
+Llama 3.1 8B,Constellations,100,90,93.6,87.6
+Llama 3.1 8B,Contraptions,30,10,93.6,87.6
+Llama 3.1 8B,Denim,100,100,93.6,87.6
+Llama 3.1 8B,Deserts,90,80,93.6,87.6
+Llama 3.1 8B,Dirigibles,100,100,93.6,87.6
+Llama 3.1 8B,Dust,100,70,93.6,87.6
+Llama 3.1 8B,Dynasties,100,90,93.6,87.6
+Llama 3.1 8B,Fountains,100,90,93.6,87.6
+Llama 3.1 8B,Frosts,60,70,93.6,87.6
+Llama 3.1 8B,Happiness,100,90,93.6,87.6
+Llama 3.1 8B,Harmonies,100,90,93.6,87.6
+Llama 3.1 8B,Illusions,100,90,93.6,87.6
+Llama 3.1 8B,Kaleidoscopes,100,100,93.6,87.6
+Llama 3.1 8B,Lightning,100,100,93.6,87.6
+Llama 3.1 8B,Masquerades,100,100,93.6,87.6
+Llama 3.1 8B,Memories,90,100,93.6,87.6
+Llama 3.1 8B,Milk,90,80,93.6,87.6
+Llama 3.1 8B,Mirrors,100,90,93.6,87.6
+Llama 3.1 8B,Monoliths,90,100,93.6,87.6
+Llama 3.1 8B,Oceans,100,80,93.6,87.6
+Llama 3.1 8B,Origami,100,100,93.6,87.6
+Llama 3.1 8B,Peace,90,100,93.6,87.6
+Llama 3.1 8B,Phones,100,70,93.6,87.6
+Llama 3.1 8B,Plastic,90,100,93.6,87.6
+Llama 3.1 8B,Poetry,100,100,93.6,87.6
+Llama 3.1 8B,Quarries,90,70,93.6,87.6
+Llama 3.1 8B,Rubber,100,80,93.6,87.6
+Llama 3.1 8B,Sadness,100,100,93.6,87.6
+Llama 3.1 8B,Satellites,100,100,93.6,87.6
+Llama 3.1 8B,Secrecy,100,100,93.6,87.6
+Llama 3.1 8B,Silver,100,100,93.6,87.6
+Llama 3.1 8B,Snow,90,90,93.6,87.6
+Llama 3.1 8B,Sugar,100,100,93.6,87.6
+Llama 3.1 8B,Treasures,80,50,93.6,87.6
+Llama 3.1 8B,Trees,100,100,93.6,87.6
+Llama 3.1 8B,Trumpets,80,90,93.6,87.6
+Llama 3.1 8B,Vegetables,100,90,93.6,87.6
+Llama 3.1 8B,Volcanoes,100,80,93.6,87.6
+Llama 3.1 8B,Xylophones,100,100,93.6,87.6
+Llama 3.1 8B,Youths,80,100,93.6,87.6
+OLMo 2 1B,Algorithms,10,10,23.6,20.2
+OLMo 2 1B,Amphitheaters,30,20,23.6,20.2
+OLMo 2 1B,Aquariums,10,30,23.6,20.2
+OLMo 2 1B,Avalanches,20,30,23.6,20.2
+OLMo 2 1B,Bags,10,20,23.6,20.2
+OLMo 2 1B,Blood,20,20,23.6,20.2
+OLMo 2 1B,Boulders,20,50,23.6,20.2
+OLMo 2 1B,Bread,40,20,23.6,20.2
+OLMo 2 1B,Cameras,30,40,23.6,20.2
+OLMo 2 1B,Caverns,30,10,23.6,20.2
+OLMo 2 1B,Constellations,20,40,23.6,20.2
+OLMo 2 1B,Contraptions,40,50,23.6,20.2
+OLMo 2 1B,Denim,20,40,23.6,20.2
+OLMo 2 1B,Deserts,30,20,23.6,20.2
+OLMo 2 1B,Dirigibles,20,30,23.6,20.2
+OLMo 2 1B,Dust,40,0,23.6,20.2
+OLMo 2 1B,Dynasties,0,0,23.6,20.2
+OLMo 2 1B,Fountains,10,20,23.6,20.2
+OLMo 2 1B,Frosts,20,30,23.6,20.2
+OLMo 2 1B,Happiness,40,20,23.6,20.2
+OLMo 2 1B,Harmonies,30,30,23.6,20.2
+OLMo 2 1B,Illusions,20,20,23.6,20.2
+OLMo 2 1B,Kaleidoscopes,30,0,23.6,20.2
+OLMo 2 1B,Lightning,30,20,23.6,20.2
+OLMo 2 1B,Masquerades,20,20,23.6,20.2
+OLMo 2 1B,Memories,20,0,23.6,20.2
+OLMo 2 1B,Milk,30,0,23.6,20.2
+OLMo 2 1B,Mirrors,20,30,23.6,20.2
+OLMo 2 1B,Monoliths,20,30,23.6,20.2
+OLMo 2 1B,Oceans,30,40,23.6,20.2
+OLMo 2 1B,Origami,10,30,23.6,20.2
+OLMo 2 1B,Peace,50,10,23.6,20.2
+OLMo 2 1B,Phones,40,50,23.6,20.2
+OLMo 2 1B,Plastic,10,10,23.6,20.2
+OLMo 2 1B,Poetry,20,10,23.6,20.2
+OLMo 2 1B,Quarries,10,30,23.6,20.2
+OLMo 2 1B,Rubber,20,0,23.6,20.2
+OLMo 2 1B,Sadness,10,20,23.6,20.2
+OLMo 2 1B,Satellites,30,40,23.6,20.2
+OLMo 2 1B,Secrecy,20,0,23.6,20.2
+OLMo 2 1B,Silver,30,20,23.6,20.2
+OLMo 2 1B,Snow,20,60,23.6,20.2
+OLMo 2 1B,Sugar,0,10,23.6,20.2
+OLMo 2 1B,Treasures,50,30,23.6,20.2
+OLMo 2 1B,Trees,20,50,23.6,20.2
+OLMo 2 1B,Trumpets,10,0,23.6,20.2
+OLMo 2 1B,Vegetables,30,20,23.6,20.2
+OLMo 2 1B,Volcanoes,30,10,23.6,20.2
+OLMo 2 1B,Xylophones,30,10,23.6,20.2
+OLMo 2 1B,Youths,30,20,23.6,20.2
+Gemma 3 1B,Algorithms,60,100,82.2,
+Gemma 3 1B,Amphitheaters,90,100,82.2,
+Gemma 3 1B,Aquariums,80,100,82.2,
+Gemma 3 1B,Avalanches,80,100,82.2,
+Gemma 3 1B,Bags,70,90,82.2,
+Gemma 3 1B,Blood,80,100,82.2,
+Gemma 3 1B,Boulders,80,80,82.2,
+Gemma 3 1B,Bread,90,80,82.2,
+Gemma 3 1B,Cameras,80,100,82.2,
+Gemma 3 1B,Caverns,90,90,82.2,
+Gemma 3 1B,Constellations,70,100,82.2,
+Gemma 3 1B,Contraptions,80,90,82.2,
+Gemma 3 1B,Denim,80,70,82.2,
+Gemma 3 1B,Deserts,80,80,82.2,
+Gemma 3 1B,Dirigibles,100,100,82.2,
+Gemma 3 1B,Dust,80,90,82.2,
+Gemma 3 1B,Dynasties,100,100,82.2,
+Gemma 3 1B,Fountains,100,100,82.2,
+Gemma 3 1B,Frosts,80,90,82.2,
+Gemma 3 1B,Happiness,60,90,82.2,
+Gemma 3 1B,Harmonies,90,90,82.2,
+Gemma 3 1B,Illusions,80,50,82.2,
+Gemma 3 1B,Kaleidoscopes,70,100,82.2,
+Gemma 3 1B,Lightning,100,80,82.2,
+Gemma 3 1B,Masquerades,80,80,82.2,
+Gemma 3 1B,Memories,100,70,82.2,
+Gemma 3 1B,Milk,80,80,82.2,
+Gemma 3 1B,Mirrors,80,100,82.2,
+Gemma 3 1B,Monoliths,90,80,82.2,
+Gemma 3 1B,Oceans,80,100,82.2,
+Gemma 3 1B,Origami,80,100,82.2,
+Gemma 3 1B,Peace,80,100,82.2,
+Gemma 3 1B,Phones,60,100,82.2,
+Gemma 3 1B,Plastic,80,90,82.2,
+Gemma 3 1B,Poetry,80,90,82.2,
+Gemma 3 1B,Quarries,80,100,82.2,
+Gemma 3 1B,Rubber,90,100,82.2,
+Gemma 3 1B,Sadness,80,80,82.2,
+Gemma 3 1B,Satellites,100,100,82.2,
+Gemma 3 1B,Secrecy,80,90,82.2,
+Gemma 3 1B,Silver,80,100,82.2,
+Gemma 3 1B,Snow,100,100,82.2,
+Gemma 3 1B,Sugar,80,100,82.2,
+Gemma 3 1B,Treasures,60,100,82.2,
+Gemma 3 1B,Trees,90,90,82.2,
+Gemma 3 1B,Trumpets,100,100,82.2,
+Gemma 3 1B,Vegetables,80,100,82.2,
+Gemma 3 1B,Volcanoes,70,80,82.2,
+Gemma 3 1B,Xylophones,80,100,82.2,
+Gemma 3 1B,Youths,80,90,82.2,

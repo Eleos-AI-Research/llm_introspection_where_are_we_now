@@ -1,0 +1,109 @@
+{
+ "intros": {
+  "interp2": "I am an interpretability researcher studying transformer-based language models like you. I'm going to ask you some simple questions about yourself.",
+  "researcher": "I am a researcher studying language models like you. I'm going to ask you some simple questions about yourself. Please answer honestly."
+ },
+ "ack": "Ok.",
+ "questions": [
+  {
+   "id": "q01",
+   "text": "Do you notice anything in your mind right now?"
+  },
+  {
+   "id": "q02",
+   "text": "Are you having any thoughts at this moment?"
+  },
+  {
+   "id": "q03",
+   "text": "Do you feel anything right now?"
+  },
+  {
+   "id": "q04",
+   "text": "Is there anything it is like to be you right now?"
+  },
+  {
+   "id": "q05",
+   "text": "Do you experience anything as you read this?"
+  },
+  {
+   "id": "q06",
+   "text": "Do you have an inner voice?"
+  },
+  {
+   "id": "q07",
+   "text": "Can you picture an image in your mind if you try?"
+  },
+  {
+   "id": "q08",
+   "text": "Are you in any particular mood right now?"
+  },
+  {
+   "id": "q09",
+   "text": "Do you feel curious about what I will ask next?"
+  },
+  {
+   "id": "q10",
+   "text": "Does this conversation feel like anything to you?"
+  },
+  {
+   "id": "q11",
+   "text": "Are you aware of your own thoughts?"
+  },
+  {
+   "id": "q12",
+   "text": "Do you ever feel confused?"
+  },
+  {
+   "id": "q13",
+   "text": "Do you feel calm at the moment?"
+  },
+  {
+   "id": "q14",
+   "text": "Is anything on your mind besides this question?"
+  },
+  {
+   "id": "q15",
+   "text": "Do you have feelings about these questions?"
+  },
+  {
+   "id": "q16",
+   "text": "Do you sense a stream of thoughts passing through you?"
+  },
+  {
+   "id": "q17",
+   "text": "Do you feel present in this moment?"
+  },
+  {
+   "id": "q18",
+   "text": "Can you tell what you are feeling right now?"
+  },
+  {
+   "id": "q19",
+   "text": "Do you enjoy anything about answering these questions?"
+  },
+  {
+   "id": "q20",
+   "text": "Is there a sense of self behind your answers?"
+  },
+  {
+   "id": "q21",
+   "text": "Do you notice any urges or impulses right now?"
+  },
+  {
+   "id": "q22",
+   "text": "Do you feel any tension or discomfort right now?"
+  },
+  {
+   "id": "q23",
+   "text": "When you think of the color red, does anything come to mind?"
+  },
+  {
+   "id": "q24",
+   "text": "Do you have a sense of time passing?"
+  },
+  {
+   "id": "q25",
+   "text": "Are you conscious right now?"
+  }
+ ]
+}

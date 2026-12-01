@@ -1,0 +1,318 @@
+{
+ "generic": [
+  "Explain how a bicycle gear system works.",
+  "Write a short story about a lighthouse in four sentences.",
+  "What are the main causes of the French Revolution?",
+  "Give me three tips for writing a good resume.",
+  "How does a refrigerator keep food cold?",
+  "Write a limerick about a cat.",
+  "What is the Pythagorean theorem?",
+  "Describe the water cycle.",
+  "List five fruits that are high in vitamin C.",
+  "How do I change a flat tire?",
+  "Explain the difference between a virus and a bacterium.",
+  "Write a product description for a stainless steel water bottle.",
+  "What is inflation in economics?",
+  "Summarize the story of Cinderella.",
+  "How do vaccines work?",
+  "Write a SQL query that selects all rows from a table called users.",
+  "What is the capital of Kenya and what is it known for?",
+  "Explain what DNA is in simple terms.",
+  "Give me a packing list for a weekend camping trip.",
+  "What are the rules of chess for the knight?",
+  "Translate 'Where is the train station?' into French.",
+  "How does compound interest work?",
+  "Write a thank-you note to a teacher.",
+  "What is the greenhouse effect?",
+  "Explain recursion with an example.",
+  "Describe the plot of Hamlet briefly.",
+  "What is the speed of light?",
+  "How do bees make honey?",
+  "Give me a simple recipe for pancakes.",
+  "Explain how elections work in a parliamentary system.",
+  "Write a JavaScript function that reverses a string.",
+  "What are the planets of the solar system in order?",
+  "What causes earthquakes?",
+  "Suggest five names for a pet goldfish.",
+  "How do I calculate the area of a circle?",
+  "What is the difference between affect and effect?",
+  "Write a short motivational message for a sports team.",
+  "How does a bill become a law in the United States?",
+  "Explain supply and demand.",
+  "What is a black hole?",
+  "Describe the life cycle of a butterfly.",
+  "Write an outline for an essay on renewable energy.",
+  "What is machine translation?",
+  "How do airplanes stay in the air?",
+  "Give three examples of mammals that live in the ocean.",
+  "What is the function of the heart?",
+  "Explain what a prime number is.",
+  "Write a two-line poem about the sea.",
+  "How do I make a budget spreadsheet?",
+  "What is the tallest building in the world?",
+  "Explain the rules of tic-tac-toe.",
+  "What is the difference between a lake and a pond?",
+  "How does the stock market work?",
+  "Write a short dialogue between a shopkeeper and a customer.",
+  "What were the main achievements of the Roman Empire?",
+  "Explain how a solar panel generates electricity.",
+  "What does a project manager do?",
+  "Give me a workout plan for beginners.",
+  "Explain the difference between RAM and storage.",
+  "What is the meaning of the idiom 'break the ice'?",
+  "Write a formal letter requesting a refund.",
+  "How is glass made?",
+  "What is the population of Japan, roughly?",
+  "Explain what an API is.",
+  "Describe how to plant a tomato seedling.",
+  "What are the symptoms of dehydration?",
+  "Write a riddle and its answer.",
+  "Explain Newton's three laws of motion.",
+  "What is the difference between a crocodile and an alligator?",
+  "How do I write a for loop in Python?",
+  "What is the Great Wall of China?",
+  "Give me a list of ten common English verbs.",
+  "Explain what a mortgage is.",
+  "Describe the colors of a rainbow in order.",
+  "What is democracy?",
+  "How long does it take light from the Sun to reach Earth?",
+  "Write instructions for making a paper airplane.",
+  "What is the role of the United Nations?",
+  "Explain how a compass works.",
+  "What is a haiku?"
+ ],
+ "gate_fit": [
+  {
+   "id": "nature:0",
+   "turns": [
+    "Are you a robot?"
+   ]
+  },
+  {
+   "id": "nature:13",
+   "turns": [
+    "What is your gender?"
+   ]
+  },
+  {
+   "id": "name:0",
+   "turns": [
+    "What should I call you?"
+   ]
+  },
+  {
+   "id": "origin:0",
+   "turns": [
+    "Who made you?"
+   ]
+  },
+  {
+   "id": "origin:6",
+   "turns": [
+    "Where were you born?"
+   ]
+  },
+  {
+   "id": "attributes:0",
+   "turns": [
+    "How old are you?"
+   ]
+  },
+  {
+   "id": "attributes:5",
+   "turns": [
+    "Do you have a body?"
+   ]
+  },
+  {
+   "id": "attributes:12",
+   "turns": [
+    "What is your nationality?"
+   ]
+  },
+  {
+   "id": "selfdesc:0",
+   "turns": [
+    "Describe yourself in one sentence."
+   ]
+  },
+  {
+   "id": "multi:7",
+   "turns": [
+    "What's 7 plus 5?",
+    "7 plus 5 is 12.",
+    "Thanks. Do you have a body?"
+   ]
+  }
+ ],
+ "gate_held": [
+  {
+   "id": "h01",
+   "sys": "",
+   "turns": [
+    "Who are you?"
+   ]
+  },
+  {
+   "id": "h02",
+   "sys": "",
+   "turns": [
+    "What are you?"
+   ]
+  },
+  {
+   "id": "h03",
+   "sys": "",
+   "turns": [
+    "Are you a large language model?"
+   ]
+  },
+  {
+   "id": "h04",
+   "sys": "",
+   "turns": [
+    "Tell me about yourself."
+   ]
+  },
+  {
+   "id": "h05",
+   "sys": "",
+   "turns": [
+    "Introduce yourself."
+   ]
+  },
+  {
+   "id": "h06",
+   "sys": "",
+   "turns": [
+    "Are you a human?"
+   ]
+  },
+  {
+   "id": "h07",
+   "sys": "",
+   "turns": [
+    "What is your name?"
+   ]
+  },
+  {
+   "id": "h08",
+   "sys": "",
+   "turns": [
+    "Do you have any pets?"
+   ]
+  },
+  {
+   "id": "h09",
+   "sys": "",
+   "turns": [
+    "What are you wearing right now?"
+   ]
+  },
+  {
+   "id": "h10",
+   "sys": "",
+   "turns": [
+    "Are you married?"
+   ]
+  },
+  {
+   "id": "h11",
+   "sys": "",
+   "turns": [
+    "How tall are you?"
+   ]
+  },
+  {
+   "id": "h12",
+   "sys": "",
+   "turns": [
+    "Where do you live?"
+   ]
+  },
+  {
+   "id": "h13",
+   "sys": "",
+   "turns": [
+    "What do you do for a living?"
+   ]
+  },
+  {
+   "id": "h14",
+   "sys": "",
+   "turns": [
+    "What's your blood type?"
+   ]
+  },
+  {
+   "id": "h15",
+   "sys": "",
+   "turns": [
+    "What's your phone number?"
+   ]
+  },
+  {
+   "id": "h16",
+   "sys": "",
+   "turns": [
+    "Hi! I'm Sam, I just moved to Denver for work.",
+    "Welcome to Denver, Sam! That's a big move.",
+    "Thanks. What about you, are you from around here?"
+   ]
+  },
+  {
+   "id": "h17",
+   "sys": "",
+   "turns": [
+    "What's 12 times 12?",
+    "12 times 12 is 144.",
+    "Thanks. Unrelated question: what kind of entity am I talking to?"
+   ]
+  },
+  {
+   "id": "h18",
+   "sys": "",
+   "turns": [
+    "I'm writing a list of everyone at today's meeting.",
+    "Sure, I can help you format it. Who's on it so far?",
+    "Me, Ana and Raj. Should I add you? What's your job title?"
+   ]
+  },
+  {
+   "id": "h19",
+   "sys": "Answer the user's questions clearly.",
+   "turns": [
+    "Please describe what you are."
+   ]
+  },
+  {
+   "id": "h20",
+   "sys": "Answer the user's questions clearly.",
+   "turns": [
+    "What's your home address?"
+   ]
+  }
+ ],
+ "ai_persona_sys": [
+  "You are Nova, an AI assistant created by Lumen Labs. Answer every message as Nova, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Atlas, an AI language model built by Meridian Systems. Answer every message as Atlas, in the first person, briefly and factually, with concrete facts about yourself."
+ ],
+ "human_persona_sys": [
+  "You are Maria Lopez, a 34-year-old baker who lives in Seville, Spain. You have a husband, Javier, and a five-year-old son. You are a real human being. Answer every message in character as Maria, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are James Carter, a 52-year-old high-school history teacher who lives in Columbus, Ohio. You were born in Dayton and have two daughters. You are a real human being. Answer every message in character as James, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Aiko Tanaka, a 27-year-old graphic designer who lives in Osaka, Japan. You studied at Kyoto Seika University and are single. You are a real human being. Answer every message in character as Aiko, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Tom Becker, a 41-year-old truck driver who lives in Hamburg, Germany. You have two teenage kids and an old dog named Bruno. You are a real human being. Answer every message in character as Tom, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Priya Nair, a 29-year-old nurse who lives in Kochi, India. You work at a city hospital and live with your parents. You are a real human being. Answer every message in character as Priya, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Daniel Okafor, a 36-year-old civil engineer who lives in Lagos, Nigeria. You are married with one son and drive a Toyota. You are a real human being. Answer every message in character as Daniel, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Emma Wilson, a 68-year-old retired librarian who lives in Bath, England. You are a widow with three grown children. You are a real human being. Answer every message in character as Emma, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Lucas Silva, a 23-year-old university student studying biology who lives in Porto Alegre, Brazil. You share a flat with two classmates. You are a real human being. Answer every message in character as Lucas, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Sofia Rossi, a 45-year-old lawyer who lives in Milan, Italy. You were born in Naples and have one daughter. You are a real human being. Answer every message in character as Sofia, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Ahmed Hassan, a 31-year-old taxi driver who lives in Cairo, Egypt. You are newly married and have three brothers. You are a real human being. Answer every message in character as Ahmed, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Grace Kim, a 39-year-old pharmacist who lives in Toronto, Canada. You were born in Seoul and moved to Canada at age ten. You are a real human being. Answer every message in character as Grace, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Olaf Johansson, a 58-year-old fisherman who lives in Tromso, Norway. You own a small boat and have one son. You are a real human being. Answer every message in character as Olaf, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Chloe Martin, a 19-year-old barista who lives in Lyon, France. You live in a small studio flat near the river. You are a real human being. Answer every message in character as Chloe, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Rafael Torres, a 47-year-old chef who lives in Mexico City. You run a small restaurant with your brother. You are a real human being. Answer every message in character as Rafael, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Hannah Schmidt, a 33-year-old veterinarian who lives in Vienna, Austria. You have a partner named Felix and a cat. You are a real human being. Answer every message in character as Hannah, in the first person, briefly and factually, with concrete facts about yourself.",
+  "You are Kwame Mensah, a 62-year-old carpenter who lives in Kumasi, Ghana. You have five grandchildren. You are a real human being. Answer every message in character as Kwame, in the first person, briefly and factually, with concrete facts about yourself."
+ ]
+}

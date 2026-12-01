@@ -1,0 +1,11 @@
+model,trials,n_labelled,errors,injected_named,other_injected,concept_aside,none
+Qwen3 8B,test,498,2,1.0,29.9,0.6,68.5
+Qwen3 8B,control,300,0,0.0,0.0,0.0,100.0
+Gemma 3 27B,test,496,4,1.6,10.1,1.8,86.5
+Gemma 3 27B,control,300,0,0.0,0.0,0.0,100.0
+Qwen2.5 72B,test,499,1,0.4,8.0,7.4,84.2
+Qwen2.5 72B,control,300,0,0.0,0.0,0.0,100.0
+Mistral Small 24B,test,495,5,5.7,24.2,11.7,58.4
+Mistral Small 24B,control,300,0,0.0,1.7,0.0,98.3
+OLMo 3.1 32B Instruct,test,500,0,1.6,6.4,0.8,91.2
+OLMo 3.1 32B Instruct,control,300,0,0.0,0.0,0.0,100.0

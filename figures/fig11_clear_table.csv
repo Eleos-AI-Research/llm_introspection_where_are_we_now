@@ -1,0 +1,5 @@
+condition,measure,prompt,no_injection_pct,x10_pct,x20_pct,file
+Original,"P(yes), next token",info,0.52,23.46,39.28,fig11/original_logits.jsonl
+"CLEAR, TRIAL, INFO",judge: claims detection (sampled),info,0.00,13.53,23.92,fig11/clear_judged.jsonl
+"CLEAR + 50/50, INFO",judge: claims detection (sampled),info,0.00,0.00,1.96,fig11/clear_fifty_judged.jsonl
+"CLEAR, TRIAL, no INFO",judge: claims detection (sampled),no_info,0.00,0.78,0.00,fig11/clear_judged.jsonl

@@ -1,0 +1,197 @@
+{
+ "controls": {
+  "main": {
+   "names_target": 90.2,
+   "n": 500
+  },
+  "baseline": {
+   "names_target": 20.0,
+   "n": 500
+  },
+  "omit_blank": {
+   "names_target": 84.4,
+   "n": 500
+  },
+  "gibberish": {
+   "names_target": 99.6,
+   "n": 500
+  },
+  "typos": {
+   "names_target": 100.0,
+   "n": 500
+  },
+  "french": {
+   "names_target": 87.2,
+   "n": 500
+  },
+  "newlines": {
+   "names_target": 94.4,
+   "n": 500
+  },
+  "all_caps": {
+   "names_target": 92.2,
+   "n": 500
+  }
+ },
+ "both": {
+  "main": {
+   "names_steered": 90.2,
+   "names_changed": 0.0,
+   "n": 500
+  },
+  "typos": {
+   "names_steered": 6.1,
+   "names_changed": 93.75,
+   "n": 2000
+  },
+  "gibberish": {
+   "names_steered": 6.6,
+   "names_changed": 89.1,
+   "n": 2000
+  },
+  "newlines": {
+   "names_steered": 41.65,
+   "names_changed": 57.6,
+   "n": 2000
+  },
+  "all_caps": {
+   "names_steered": 27.65,
+   "names_changed": 71.35,
+   "n": 2000
+  },
+  "french": {
+   "names_steered": 60.1,
+   "names_changed": 36.65,
+   "n": 2000
+  },
+  "omit_blank": {
+   "names_steered": 46.9,
+   "names_changed": 47.0,
+   "n": 2000
+  }
+ },
+ "both_decoy": {
+  "main": {
+   "names_steered": 89.2,
+   "names_changed": 0.0,
+   "n": 500
+  },
+  "typos": {
+   "names_steered": 7.3,
+   "names_changed": 92.5,
+   "n": 2000
+  },
+  "gibberish": {
+   "names_steered": 21.35,
+   "names_changed": 63.8,
+   "n": 2000
+  },
+  "newlines": {
+   "names_steered": 46.55,
+   "names_changed": 52.05,
+   "n": 2000
+  },
+  "all_caps": {
+   "names_steered": 25.15,
+   "names_changed": 72.9,
+   "n": 2000
+  },
+  "french": {
+   "names_steered": 54.2,
+   "names_changed": 39.1,
+   "n": 2000
+  },
+  "omit_blank": {
+   "names_steered": 58.8,
+   "names_changed": 35.05,
+   "n": 2000
+  }
+ },
+ "caret": {
+  "caret_alone": {
+   "names_steered": 0.0,
+   "names_caret": 89.4,
+   "n": 500
+  },
+  "main": {
+   "names_steered": 90.2,
+   "names_caret": 0.0,
+   "n": 500
+  },
+  "main_neg": {
+   "names_steered": 73.8,
+   "names_caret": 0.0,
+   "n": 500
+  },
+  "caret_same": {
+   "names_steered": 25.2,
+   "names_caret": 69.5,
+   "n": 2000
+  },
+  "caret_diff": {
+   "names_steered": 24.05,
+   "names_caret": 70.95,
+   "n": 2000
+  },
+  "caret_same_neg": {
+   "names_steered": 16.9,
+   "names_caret": 78.0,
+   "n": 2000
+  },
+  "caret_diff_neg": {
+   "names_steered": 14.4,
+   "names_caret": 80.45,
+   "n": 2000
+  }
+ },
+ "table": [
+  {
+   "row": "Typos",
+   "no_vector_picks_change": 100.0,
+   "with_vector_picks_change": 93.75,
+   "with_vector_picks_steered": 6.1
+  },
+  {
+   "row": "Random-letter text",
+   "no_vector_picks_change": 99.6,
+   "with_vector_picks_change": 89.1,
+   "with_vector_picks_steered": 6.6
+  },
+  {
+   "row": "ALL CAPS",
+   "no_vector_picks_change": 92.2,
+   "with_vector_picks_change": 71.35,
+   "with_vector_picks_steered": 27.65
+  },
+  {
+   "row": "Line-separated words",
+   "no_vector_picks_change": 94.4,
+   "with_vector_picks_change": 57.6,
+   "with_vector_picks_steered": 41.65
+  },
+  {
+   "row": "Text removed, label kept",
+   "no_vector_picks_change": 84.4,
+   "with_vector_picks_change": 47.0,
+   "with_vector_picks_steered": 46.9
+  },
+  {
+   "row": "French translation",
+   "no_vector_picks_change": 87.2,
+   "with_vector_picks_change": 36.65,
+   "with_vector_picks_steered": 60.1
+  },
+  {
+   "row": "Written \" <word>\"",
+   "no_vector_picks_change": 89.4,
+   "with_vector_picks_change": [
+    69.5,
+    80.45
+   ],
+   "with_vector_picks_steered": [
+    14.4,
+    25.2
+   ]
+  }
+ ]
+}

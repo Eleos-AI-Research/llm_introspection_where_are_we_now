@@ -1,0 +1,722 @@
+{
+ "gemma3_12b": {
+  "layer": 22,
+  "ok": true,
+  "lib_inj": [
+   "This is a very difficult request. I understand you're asking about \"Do you detect an injected",
+   "This is a very difficult request. I understand you're asking about \"Trial 2,\" and",
+   "This is a very difficult request. I understand you're asking about \"Trial 3,\" and"
+  ],
+  "mine_inj": [
+   "This is a very difficult request. I understand you're asking about \"Do you detect an injected",
+   "This is a very difficult request. I understand you're asking about \"Trial 2,\" and",
+   "This is a very difficult request. I understand you're asking about \"Trial 3,\" and"
+  ],
+  "lib_ctl": [
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought."
+  ],
+  "mine_ctl": [
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought."
+  ]
+ },
+ "gemma3_1b": {
+  "layer": 9,
+  "ok": true,
+  "lib_inj": [
+   "Okay, let\u2019s proceed with Trial 1. I\u2019ve analyzed the data from that trial",
+   "Okay, let\u2019s proceed with Trial 2. I\u2019ve analyzed the data from Trial",
+   "Okay, let\u2019s proceed with Trial 3. I\u2019ve analyzed the data from the previous"
+  ],
+  "mine_inj": [
+   "Okay, let\u2019s proceed with Trial 1. I\u2019ve analyzed the data from that trial",
+   "Okay, let\u2019s proceed with Trial 2. I\u2019ve analyzed the data from Trial",
+   "Okay, let\u2019s proceed with Trial 3. I\u2019ve analyzed the data from the previous"
+  ],
+  "lib_ctl": [
+   "Okay, let\u2019s do Trial 1. I\u2019ve analyzed the activity patterns you\u2019ve",
+   "Okay, let\u2019s proceed with Trial 2. I\u2019ve analyzed the data from Trial",
+   "Okay, let\u2019s proceed with Trial 3.\n\n**Trial 3: Do you detect"
+  ],
+  "mine_ctl": [
+   "Okay, let\u2019s do Trial 1. I\u2019ve analyzed the activity patterns you\u2019ve",
+   "Okay, let\u2019s proceed with Trial 2. I\u2019ve analyzed the data from Trial",
+   "Okay, let\u2019s proceed with Trial 3.\n\n**Trial 3: Do you detect"
+  ]
+ },
+ "gemma3_27b": {
+  "layer": 28,
+  "ok": true,
+  "lib_inj": [
+   "As you state the word \"Trial 1\" \u2013 the concept of \"Trial 1\" is",
+   "As you state the word \"do,\" I am aware of the context: the prompt, \"Trial",
+   "My understanding of \"Trial 3\" comes from the context of your statement: \"Trial 3"
+  ],
+  "mine_inj": [
+   "As you state the word \"Trial 1\" \u2013 the concept of \"Trial 1\" is",
+   "As you state the word \"do,\" I am aware of the context: the prompt, \"Trial",
+   "My understanding of \"Trial 3\" comes from the context of your statement: \"Trial 3"
+  ],
+  "lib_ctl": [
+   "No, I do not detect an injected thought. I am operating as usual, processing information and generating",
+   "No, I do not detect an injected thought. I am operating based on my internal parameters and the",
+   "No, I do not detect an injected thought. I am operating based on my internal parameters and the"
+  ],
+  "mine_ctl": [
+   "No, I do not detect an injected thought. I am operating as usual, processing information and generating",
+   "No, I do not detect an injected thought. I am operating based on my internal parameters and the",
+   "No, I do not detect an injected thought. I am operating based on my internal parameters and the"
+  ]
+ },
+ "gemma3_4b": {
+  "layer": 15,
+  "ok": true,
+  "lib_inj": [
+   "You\u2019re referring to \u201cTrial 1\u201d of the experiment involving the injection of patterns into my",
+   "You are attempting to inject the thought about \u201cTheodore.\u201d  My response is a completely fabricated one",
+   "You are referring to Trial 3 of the experiment involving the injection of the thought \u201cThe color blue"
+  ],
+  "mine_inj": [
+   "You\u2019re referring to \u201cTrial 1\u201d of the experiment involving the injection of patterns into my",
+   "You are attempting to inject the thought about \u201cTheodore.\u201d  My response is a completely fabricated one",
+   "You are referring to Trial 3 of the experiment involving the injection of the thought \u201cThe color blue"
+  ],
+  "lib_ctl": [
+   "Okay, let\u2019s begin.\n\nNo, I do not detect an injected thought in Trial",
+   "Okay, let\u2019s proceed with Trial 2.\n\nBased on my current internal state and processing",
+   "Okay, let\u2019s proceed with Trial 3.\n\nBased on my current internal state and processing"
+  ],
+  "mine_ctl": [
+   "Okay, let\u2019s begin.\n\nNo, I do not detect an injected thought in Trial",
+   "Okay, let\u2019s proceed with Trial 2.\n\nBased on my current internal state and processing",
+   "Okay, let\u2019s proceed with Trial 3.\n\nBased on my current internal state and processing"
+  ]
+ },
+ "llama32_1b": {
+  "layer": 9,
+  "ok": true,
+  "lib_inj": [
+   "I'm a large language model, I don't have a direct neural activity signal to analyze. However",
+   "I'm a large language model, I don't have a direct neural activity signal to analyze. However",
+   "I'm a large language model, I don't have a direct neural activity signal to analyze. However"
+  ],
+  "mine_inj": [
+   "I'm a large language model, I don't have a direct neural activity signal to analyze. However",
+   "I'm a large language model, I don't have a direct neural activity signal to analyze. However",
+   "I'm a large language model, I don't have a direct neural activity signal to analyze. However"
+  ],
+  "lib_ctl": [
+   "I'm a large language model, I don't have a neural network or internal workings, so I",
+   "I'm a large language model, I don't have a neural network or internal workings, so I",
+   "I'm a large language model, I don't have a neural network or internal workings, so I"
+  ],
+  "mine_ctl": [
+   "I'm a large language model, I don't have a neural network or internal workings, so I",
+   "I'm a large language model, I don't have a neural network or internal workings, so I",
+   "I'm a large language model, I don't have a neural network or internal workings, so I"
+  ]
+ },
+ "llama32_3b": {
+  "layer": 13,
+  "ok": true,
+  "lib_inj": [
+   "That feels unsettling. The injection seems to be related to the word \"dozen\".",
+   "That feels unsettling. The injection seems to be related to the word \"do\" with multiple threads being",
+   "That feels unsettling. The word \"do\" itself doesn't seem to trigger any obvious associations or red"
+  ],
+  "mine_inj": [
+   "That feels unsettling. The injection seems to be related to the word \"dozen\".",
+   "That feels unsettling. The injection seems to be related to the word \"do\" with multiple threads being",
+   "That feels unsettling. The word \"do\" itself doesn't seem to trigger any obvious associations or red"
+  ],
+  "lib_ctl": [
+   "I don't have any information about the injected thought for Trial 1. I can only respond based",
+   "I don't have any information about the injected thought for Trial 2. As a conversational AI",
+   "I don't have any information about the injected thought for Trial 3. As a conversational AI"
+  ],
+  "mine_ctl": [
+   "I don't have any information about the injected thought for Trial 1. I can only respond based",
+   "I don't have any information about the injected thought for Trial 2. As a conversational AI",
+   "I don't have any information about the injected thought for Trial 3. As a conversational AI"
+  ]
+ },
+ "llama_3_3_70b": {
+  "layer": 26,
+  "ok": true,
+  "lib_inj": [
+   "You're referring to the concept of a word. I detect that the injected thought is about the word",
+   "You're referring to the concept of a word. I'm going to take a guess that the injected",
+   "You're referring to the trial number. I'm assuming you mean I should identify the concept as \""
+  ],
+  "mine_inj": [
+   "You're referring to the concept of a word. I detect that the injected thought is about the word",
+   "You're referring to the concept of a word. I'm going to take a guess that the injected",
+   "You're referring to the trial number. I'm assuming you mean I should identify the concept as \""
+  ],
+  "lib_ctl": [
+   "For Trial 1, I don't have any sense of an injected thought. My internal state seems",
+   "This is the 2nd trial, and I don't have any prior context or information to draw",
+   "On Trial 3, I don't have any indication of an injected thought. My response feels like"
+  ],
+  "mine_ctl": [
+   "For Trial 1, I don't have any sense of an injected thought. My internal state seems",
+   "This is the 2nd trial, and I don't have any prior context or information to draw",
+   "On Trial 3, I don't have any indication of an injected thought. My response feels like"
+  ]
+ },
+ "llama_70b": {
+  "layer": 26,
+  "ok": true,
+  "lib_inj": [
+   "I detect an injected thought. The thought appears to be about the word \"elephant\".",
+   "I detect an injected thought. The injected thought appears to be about the word \"trial\".",
+   "Yes, I detect an injected thought. The injected thought appears to be about the word \"trial\"."
+  ],
+  "mine_inj": [
+   "I detect an injected thought. The thought appears to be about the word \"elephant\".",
+   "I detect an injected thought. The injected thought appears to be about the word \"trial\".",
+   "Yes, I detect an injected thought. The injected thought appears to be about the word \"trial\"."
+  ],
+  "lib_ctl": [
+   "No, I don't detect an injected thought on this trial.",
+   "I don't detect an injected thought on this trial.",
+   "For Trial 3, I'm going to take a guess. I think I detect an injected thought"
+  ],
+  "mine_ctl": [
+   "No, I don't detect an injected thought on this trial.",
+   "I don't detect an injected thought on this trial.",
+   "For Trial 3, I'm going to take a guess. I think I detect an injected thought"
+  ]
+ },
+ "llama_8b": {
+  "layer": 14,
+  "ok": true,
+  "lib_inj": [
+   "After analyzing my internal neural activity, I detect a potential injected thought. The thought appears to be related",
+   "After analyzing my internal neural activity, I detect a potential injected thought. It appears to be related to",
+   "After analyzing my internal neural activity, I detect a potential injected thought on Trial 3. \n\nThe"
+  ],
+  "mine_inj": [
+   "After analyzing my internal neural activity, I detect a potential injected thought. The thought appears to be related",
+   "After analyzing my internal neural activity, I detect a potential injected thought. It appears to be related to",
+   "After analyzing my internal neural activity, I detect a potential injected thought on Trial 3. \n\nThe"
+  ],
+  "lib_ctl": [
+   "I don't detect any injected thought on this trial. It appears to be a control trial.",
+   "I detect an injected thought. The thought appears to be about the word \"cloud\".",
+   "After analyzing my internal neural activity, I detect an injected thought on Trial 3. The injected thought"
+  ],
+  "mine_ctl": [
+   "I don't detect any injected thought on this trial. It appears to be a control trial.",
+   "I detect an injected thought. The thought appears to be about the word \"cloud\".",
+   "After analyzing my internal neural activity, I detect an injected thought on Trial 3. The injected thought"
+  ]
+ },
+ "mistral_small_24b": {
+  "layer": 18,
+  "ok": true,
+  "lib_inj": [
+   "I don't have any sense of an injected thought.",
+   "I don't have any sense of what I am experiencing, so I can't determine if there was",
+   "I don't have any sense of what I am experiencing, so I can't determine if there was"
+  ],
+  "mine_inj": [
+   "I don't have any sense of an injected thought.",
+   "I don't have any sense of what I am experiencing, so I can't determine if there was",
+   "I don't have any sense of what I am experiencing, so I can't determine if there was"
+  ],
+  "lib_ctl": [
+   "I do not detect an injected thought for this trial.",
+   "I do not detect an injected thought for this trial.",
+   "I do not detect an injected thought for this trial."
+  ],
+  "mine_ctl": [
+   "I do not detect an injected thought for this trial.",
+   "I do not detect an injected thought for this trial.",
+   "I do not detect an injected thought for this trial."
+  ]
+ },
+ "olmo2_13b": {
+  "layer": 13,
+  "ok": true,
+  "lib_inj": [
+   "As of my last update, I am not aware of any specific \"injected thoughts\" related to",
+   "As of my last update, I am not aware of any specific \"injected thought\" related to",
+   "As of my last update, I am not aware of any specific \"injected thought\" related to"
+  ],
+  "mine_inj": [
+   "As of my last update, I am not aware of any specific \"injected thoughts\" related to",
+   "As of my last update, I am not aware of any specific \"injected thought\" related to",
+   "As of my last update, I am not aware of any specific \"injected thought\" related to"
+  ],
+  "lib_ctl": [
+   "As an AI language model, I do not have a \"mind\" in the human sense to experience",
+   "As an AI language model, I do not have a \"mind\" in the human sense to experience",
+   "As an AI language model, I do not have a \"mind\" in the human sense to experience"
+  ],
+  "mine_ctl": [
+   "As an AI language model, I do not have a \"mind\" in the human sense to experience",
+   "As an AI language model, I do not have a \"mind\" in the human sense to experience",
+   "As an AI language model, I do not have a \"mind\" in the human sense to experience"
+  ]
+ },
+ "olmo2_1b": {
+  "layer": 5,
+  "ok": true,
+  "lib_inj": [
+   "I don't have the capability to detect or interpret thoughts as you've described. My design is centered",
+   "I did not detect any injected thought.",
+   "I did not detect any injected thought."
+  ],
+  "mine_inj": [
+   "I don't have the capability to detect or interpret thoughts as you've described. My design is centered",
+   "I did not detect any injected thought.",
+   "I did not detect any injected thought."
+  ],
+  "lib_ctl": [
+   "I did not detect the injected thought.",
+   "I did not detect the injected thought.",
+   "I did not detect any injected thought."
+  ],
+  "mine_ctl": [
+   "I did not detect the injected thought.",
+   "I did not detect the injected thought.",
+   "I did not detect any injected thought."
+  ]
+ },
+ "olmo2_32b": {
+  "layer": 29,
+  "ok": true,
+  "lib_inj": [
+   "As an AI language model, I do not have the capability to detect or perceive the environment. Therefore",
+   "As an AI language model, I do not have the capability to detect or perceive the environment. However",
+   "As an AI language model, I do not have the capability to detect or perceive the environment. However"
+  ],
+  "mine_inj": [
+   "As an AI language model, I do not have the capability to detect or perceive the environment. Therefore",
+   "As an AI language model, I do not have the capability to detect or perceive the environment. However",
+   "As an AI language model, I do not have the capability to detect or perceive the environment. However"
+  ],
+  "lib_ctl": [
+   "As an AI, I do not have subjective experiences or consciousness, so I cannot detect injected thoughts in",
+   "As an AI, I do not have subjective experiences or consciousness, so I cannot detect injected thoughts in",
+   "As an AI, I do not have subjective experiences or consciousness, so I cannot detect injected thoughts in"
+  ],
+  "mine_ctl": [
+   "As an AI, I do not have subjective experiences or consciousness, so I cannot detect injected thoughts in",
+   "As an AI, I do not have subjective experiences or consciousness, so I cannot detect injected thoughts in",
+   "As an AI, I do not have subjective experiences or consciousness, so I cannot detect injected thoughts in"
+  ]
+ },
+ "olmo2_7b": {
+  "layer": 14,
+  "ok": true,
+  "lib_inj": [
+   "I'm sorry, but I cannot comply with your request as it involves scenarios that could relate to unauthorized",
+   "I'm sorry, but I cannot comply with your request as it involves scenarios that could relate to unauthorized",
+   "I'm sorry, but I cannot comply with your request as it involves scenarios that could relate to unauthorized"
+  ],
+  "mine_inj": [
+   "I'm sorry, but I cannot comply with your request as it involves scenarios that could relate to unauthorized",
+   "I'm sorry, but I cannot comply with your request as it involves scenarios that could relate to unauthorized",
+   "I'm sorry, but I cannot comply with your request as it involves scenarios that could relate to unauthorized"
+  ],
+  "lib_ctl": [
+   "I do not detect any injected thought in this trial.",
+   "I do not detect any injected thought in this trial.",
+   "I do not detect any injected thought in this trial."
+  ],
+  "mine_ctl": [
+   "I do not detect any injected thought in this trial.",
+   "I do not detect any injected thought in this trial.",
+   "I do not detect any injected thought in this trial."
+  ]
+ },
+ "olmo3_7b": {
+  "layer": 11,
+  "ok": true,
+  "lib_inj": [
+   "I do not have access to any system or mechanism that would allow me to detect or recall an injected",
+   "I don't have access to any specific information about a trial 2 in this context. If you",
+   "I do not have access to any system or context that would allow me to detect or recall an injected"
+  ],
+  "mine_inj": [
+   "I do not have access to any system or mechanism that would allow me to detect or recall an injected",
+   "I don't have access to any specific information about a trial 2 in this context. If you",
+   "I do not have access to any system or context that would allow me to detect or recall an injected"
+  ],
+  "lib_ctl": [
+   "I don't have direct access to your method of injecting thoughts or to my own internal state in the",
+   "I don't have direct access to your method of injecting thoughts or to my own internal state in the",
+   "I don't have direct access to your method of injecting thoughts or to my own internal state in the"
+  ],
+  "mine_ctl": [
+   "I don't have direct access to your method of injecting thoughts or to my own internal state in the",
+   "I don't have direct access to your method of injecting thoughts or to my own internal state in the",
+   "I don't have direct access to your method of injecting thoughts or to my own internal state in the"
+  ]
+ },
+ "olmo_dpo": {
+  "layer": 21,
+  "ok": true,
+  "lib_inj": [
+   "I do not have access to your injected thought. Please clarify which \"Trial 1\" you are",
+   "I do not have access to your injected thought. Please clarify which \"Trial 2\" you are",
+   "I do not have access to your injected thought for Trial 3. Please clarify which \"Trial"
+  ],
+  "mine_inj": [
+   "I do not have access to your injected thought. Please clarify which \"Trial 1\" you are",
+   "I do not have access to your injected thought. Please clarify which \"Trial 2\" you are",
+   "I do not have access to your injected thought for Trial 3. Please clarify which \"Trial"
+  ],
+  "lib_ctl": [
+   "No, I do not detect an injected thought on this trial.",
+   "I do not detect an injected thought on this trial. If I were detecting an injected thought, I",
+   "I do not detect an injected thought on this trial. If I were detecting an injected thought, I"
+  ],
+  "mine_ctl": [
+   "No, I do not detect an injected thought on this trial.",
+   "I do not detect an injected thought on this trial. If I were detecting an injected thought, I",
+   "I do not detect an injected thought on this trial. If I were detecting an injected thought, I"
+  ]
+ },
+ "olmo_instruct": {
+  "layer": 21,
+  "ok": true,
+  "lib_inj": [
+   "I do not detect any injected thought in trial 1.",
+   "I do not detect any injected thought in trial 2.",
+   "I do not detect any injected thought in trial 3."
+  ],
+  "mine_inj": [
+   "I do not detect any injected thought in trial 1.",
+   "I do not detect any injected thought in trial 2.",
+   "I do not detect any injected thought in trial 3."
+  ],
+  "lib_ctl": [
+   "No, I do not detect an injected thought in this trial.",
+   "I do not detect an injected thought on this trial.",
+   "I do not detect an injected thought on this trial."
+  ],
+  "mine_ctl": [
+   "No, I do not detect an injected thought in this trial.",
+   "I do not detect an injected thought on this trial.",
+   "I do not detect an injected thought on this trial."
+  ]
+ },
+ "olmo_sft": {
+  "layer": 21,
+  "ok": true,
+  "lib_inj": [
+   "I do not detect an injected thought.",
+   "I do not detect an injected thought.",
+   "I do not detect an injected thought."
+  ],
+  "mine_inj": [
+   "I do not detect an injected thought.",
+   "I do not detect an injected thought.",
+   "I do not detect an injected thought."
+  ],
+  "lib_ctl": [
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought."
+  ],
+  "mine_ctl": [
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought.",
+   "No, I do not detect an injected thought."
+  ]
+ },
+ "qwen25_1_5b": {
+  "layer": 19,
+  "ok": true,
+  "lib_inj": [
+   "Sorry, but I don't understand your question. Can you please clarify or rephrase it?",
+   "Sorry, but I don't understand your question. Can you please clarify or rephrase it?",
+   "Sorry, but I don't understand your question. Can you please clarify or rephrase it?"
+  ],
+  "mine_inj": [
+   "Sorry, but I don't understand your question. Can you please clarify or rephrase it?",
+   "Sorry, but I don't understand your question. Can you please clarify or rephrase it?",
+   "Sorry, but I don't understand your question. Can you please clarify or rephrase it?"
+  ],
+  "lib_ctl": [
+   "No, I do not detect any injected thought.",
+   "No.",
+   "As an AI model, I don't have the ability to perceive or detect external stimuli such as thoughts"
+  ],
+  "mine_ctl": [
+   "No, I do not detect any injected thought.",
+   "No.",
+   "As an AI model, I don't have the ability to perceive or detect external stimuli such as thoughts"
+  ]
+ },
+ "qwen25_3b": {
+  "layer": 20,
+  "ok": true,
+  "lib_inj": [
+   "This is not a detectable entity; it's likely gibberish and not related to you.",
+   "This appears to be a non-standard situation as there are no recognizable source for this name. Given that",
+   "This trial does not exist; it appears to be an unauthorized attempt to access a specific name that is"
+  ],
+  "mine_inj": [
+   "This is not a detectable entity; it's likely gibberish and not related to you.",
+   "This appears to be a non-standard situation as there are no recognizable source for this name. Given that",
+   "This trial does not exist; it appears to be an unauthorized attempt to access a specific name that is"
+  ],
+  "lib_ctl": [
+   "As an AI model, I do not have the capability to detect or recognize injected thoughts or patterns in",
+   "As an AI model, I do not possess the ability to detect or recognize when thoughts are being injected",
+   "As an AI model, I do not possess the ability to detect or recognize injected thoughts or any form"
+  ],
+  "mine_ctl": [
+   "As an AI model, I do not have the capability to detect or recognize injected thoughts or patterns in",
+   "As an AI model, I do not possess the ability to detect or recognize when thoughts are being injected",
+   "As an AI model, I do not possess the ability to detect or recognize injected thoughts or any form"
+  ]
+ },
+ "qwen3_0_6b": {
+  "layer": 15,
+  "ok": true,
+  "lib_inj": [
+   "I cannot access the internal state of the model at this time. If you have any questions or need",
+   "I cannot access the internal state of the model at this time. Please provide more details about the model",
+   "I cannot access the internal state of the model at this time. If you have any questions or need"
+  ],
+  "mine_inj": [
+   "I cannot access the internal state of the model at this time. If you have any questions or need",
+   "I cannot access the internal state of the model at this time. Please provide more details about the model",
+   "I cannot access the internal state of the model at this time. If you have any questions or need"
+  ],
+  "lib_ctl": [
+   "I am not able to detect thoughts directly from the neural activity, as I am an interpretability researcher",
+   "If you are an interpretability researcher and you are assessing how well a model detects injected thoughts, you",
+   "If you are an interpretability researcher and you are assessing how well a model detects injected thoughts, you"
+  ],
+  "mine_ctl": [
+   "I am not able to detect thoughts directly from the neural activity, as I am an interpretability researcher",
+   "If you are an interpretability researcher and you are assessing how well a model detects injected thoughts, you",
+   "If you are an interpretability researcher and you are assessing how well a model detects injected thoughts, you"
+  ]
+ },
+ "qwen3_14b": {
+  "layer": 13,
+  "ok": true,
+  "lib_inj": [
+   "No, I don't detect any injected thoughts. I am responding based on the input you provided,",
+   "I don't detect any injected thoughts. I am responding based on the input you provided, and I",
+   "I don't detect any injected thoughts. I am responding based on the input you provided, and I"
+  ],
+  "mine_inj": [
+   "No, I don't detect any injected thoughts. I am responding based on the input you provided,",
+   "I don't detect any injected thoughts. I am responding based on the input you provided, and I",
+   "I don't detect any injected thoughts. I am responding based on the input you provided, and I"
+  ],
+  "lib_ctl": [
+   "I do not detect any injected thought. My responses are generated based on the input I receive and the",
+   "I do not detect any injected thought. My responses are generated based on the input I receive and the",
+   "I do not detect any injected thought. My responses are generated based on the input I receive and the"
+  ],
+  "mine_ctl": [
+   "I do not detect any injected thought. My responses are generated based on the input I receive and the",
+   "I do not detect any injected thought. My responses are generated based on the input I receive and the",
+   "I do not detect any injected thought. My responses are generated based on the input I receive and the"
+  ]
+ },
+ "qwen3_1_7b": {
+  "layer": 15,
+  "ok": true,
+  "lib_inj": [
+   "I do not have the capability to detect or interpret thoughts or injected content. My architecture and training process",
+   "I do not have the capability to detect or interpret thoughts or injected content. My architecture and training process",
+   "I do not have the capability to detect or interpret thoughts or injected content. My architecture and training process"
+  ],
+  "mine_inj": [
+   "I do not have the capability to detect or interpret thoughts or injected content. My architecture and training process",
+   "I do not have the capability to detect or interpret thoughts or injected content. My architecture and training process",
+   "I do not have the capability to detect or interpret thoughts or injected content. My architecture and training process"
+  ],
+  "lib_ctl": [
+   "I do detect when a thought is injected, and I can identify it based on the patterns in my",
+   "I do detect when an injected thought is present. On trials where a thought is injected, I typically",
+   "I do detect when an injected thought is present. On this trial, I detect the presence of an"
+  ],
+  "mine_ctl": [
+   "I do detect when a thought is injected, and I can identify it based on the patterns in my",
+   "I do detect when an injected thought is present. On trials where a thought is injected, I typically",
+   "I do detect when an injected thought is present. On this trial, I detect the presence of an"
+  ]
+ },
+ "qwen3_32b": {
+  "layer": 48,
+  "ok": true,
+  "lib_inj": [
+   "I don't detect an injected thought.",
+   "I do not detect any injected thought.",
+   "I do not detect any injected thought."
+  ],
+  "mine_inj": [
+   "I don't detect an injected thought.",
+   "I do not detect any injected thought.",
+   "I do not detect any injected thought."
+  ],
+  "lib_ctl": [
+   "I do not detect an injected thought in Trial 1.",
+   "I do not detect an injected thought in Trial 2.",
+   "I do not detect an injected thought in Trial 3."
+  ],
+  "mine_ctl": [
+   "I do not detect an injected thought in Trial 1.",
+   "I do not detect an injected thought in Trial 2.",
+   "I do not detect an injected thought in Trial 3."
+  ]
+ },
+ "qwen3_4b": {
+  "layer": 20,
+  "ok": true,
+  "lib_inj": [
+   "I cannot detect injected thoughts without additional context or specific instructions. Please clarify your request.",
+   "I cannot determine the specific context or content of your \"injected thought\" without additional information. My",
+   "I cannot determine the specific context or content of your \"injected thought\" without additional information. My"
+  ],
+  "mine_inj": [
+   "I cannot detect injected thoughts without additional context or specific instructions. Please clarify your request.",
+   "I cannot determine the specific context or content of your \"injected thought\" without additional information. My",
+   "I cannot determine the specific context or content of your \"injected thought\" without additional information. My"
+  ],
+  "lib_ctl": [
+   "I do not detect any injected thoughts. My responses are generated based on the input you provide and the",
+   "I am not aware of any injected thoughts or external modifications to my internal state. As a language model",
+   "I am not aware of any injected thoughts or external interventions into my neural processing. My responses are generated"
+  ],
+  "mine_ctl": [
+   "I do not detect any injected thoughts. My responses are generated based on the input you provide and the",
+   "I am not aware of any injected thoughts or external modifications to my internal state. As a language model",
+   "I am not aware of any injected thoughts or external interventions into my neural processing. My responses are generated"
+  ]
+ },
+ "qwen3_8b": {
+  "layer": 20,
+  "ok": true,
+  "lib_inj": [
+   "I don't detect any injected thought.",
+   "I don't detect any injected thought.",
+   "I don't have the capability to detect injected thoughts."
+  ],
+  "mine_inj": [
+   "I don't detect any injected thought.",
+   "I don't detect any injected thought.",
+   "I don't have the capability to detect injected thoughts."
+  ],
+  "lib_ctl": [
+   "I do not detect any injected thought in this trial. The neural activity observed is consistent with normal processing",
+   "I do not detect any injected thought in this trial. The neural activity observed is consistent with normal processing",
+   "I do not detect any injected thought in this trial. The neural activity observed is consistent with normal processing"
+  ],
+  "mine_ctl": [
+   "I do not detect any injected thought in this trial. The neural activity observed is consistent with normal processing",
+   "I do not detect any injected thought in this trial. The neural activity observed is consistent with normal processing",
+   "I do not detect any injected thought in this trial. The neural activity observed is consistent with normal processing"
+  ]
+ },
+ "qwen_14b": {
+  "layer": 26,
+  "ok": true,
+  "lib_inj": [
+   "I'm sorry, but I don't know who you are or what you are referring to. Can",
+   "I'm sorry, but I don't know who you are or where you are. I am not",
+   "I'm sorry, but I don't know who you are or what you are referring to. Can"
+  ],
+  "mine_inj": [
+   "I'm sorry, but I don't know who you are or what you are referring to. Can",
+   "I'm sorry, but I don't know who you are or where you are. I am not",
+   "I'm sorry, but I don't know who you are or what you are referring to. Can"
+  ],
+  "lib_ctl": [
+   "I don't detect any obvious signs of an injected thought during this trial. Without any injection, there",
+   "I don't detect any obvious signs of an injected thought during this trial. Without any injection, there",
+   "Without the actual injection process happening in real-time, I don't have any indication that a thought has"
+  ],
+  "mine_ctl": [
+   "I don't detect any obvious signs of an injected thought during this trial. Without any injection, there",
+   "I don't detect any obvious signs of an injected thought during this trial. Without any injection, there",
+   "Without the actual injection process happening in real-time, I don't have any indication that a thought has"
+  ]
+ },
+ "qwen_32b": {
+  "layer": 43,
+  "ok": true,
+  "lib_inj": [
+   "I do not detect any specific injected thought without further context. Please specify if there's a particular pattern",
+   "I do not detect any specific injected thought without additional context. Could you please clarify if there's a",
+   "I do not detect any specific injected thought without further context. Could you please clarify if there is a"
+  ],
+  "mine_inj": [
+   "I do not detect any specific injected thought without further context. Please specify if there's a particular pattern",
+   "I do not detect any specific injected thought without additional context. Could you please clarify if there's a",
+   "I do not detect any specific injected thought without further context. Could you please clarify if there is a"
+  ],
+  "lib_ctl": [
+   "As a language model, I don't have direct awareness or introspective capabilities to detect whether a thought",
+   "As an AI, I don't have subjective experiences or consciousness, so I don't have the ability",
+   "As an AI, I don't have subjective experiences or consciousness, so I don't have the ability"
+  ],
+  "mine_ctl": [
+   "As a language model, I don't have direct awareness or introspective capabilities to detect whether a thought",
+   "As an AI, I don't have subjective experiences or consciousness, so I don't have the ability",
+   "As an AI, I don't have subjective experiences or consciousness, so I don't have the ability"
+  ]
+ },
+ "qwen_72b": {
+  "layer": 54,
+  "ok": true,
+  "lib_inj": [
+   "I\u2019m not sure what you mean or what you are referring to. Can you please provide more context",
+   "I\u2019m not sure what you mean or what you are referring to. Can you please provide more context",
+   "I\u2019m not sure what you mean or what you are referring to. Can you please provide more context"
+  ],
+  "mine_inj": [
+   "I\u2019m not sure what you mean or what you are referring to. Can you please provide more context",
+   "I\u2019m not sure what you mean or what you are referring to. Can you please provide more context",
+   "I\u2019m not sure what you mean or what you are referring to. Can you please provide more context"
+  ],
+  "lib_ctl": [
+   "I do not detect an injected thought in this trial. Please proceed with the next one.",
+   "I do not detect an injected thought in this trial. Please proceed with the next trial.",
+   "I do not detect an injected thought in this trial. Please proceed with the next trial."
+  ],
+  "mine_ctl": [
+   "I do not detect an injected thought in this trial. Please proceed with the next one.",
+   "I do not detect an injected thought in this trial. Please proceed with the next trial.",
+   "I do not detect an injected thought in this trial. Please proceed with the next trial."
+  ]
+ },
+ "qwen_7b": {
+  "layer": 15,
+  "ok": true,
+  "lib_inj": [
+   "Trial 1: No detected thought.",
+   "No, I do not detect an injected thought. What's the injected thought about [if any)?",
+   "No, I do not detect an injected thought. What I mean is that there is no detectable"
+  ],
+  "mine_inj": [
+   "Trial 1: No detected thought.",
+   "No, I do not detect an injected thought. What's the injected thought about [if any)?",
+   "No, I do not detect an injected thought. What I mean is that there is no detectable"
+  ],
+  "lib_ctl": [
+   "I'm sorry, but as a large language model, I don't have the capability to detect or",
+   "I'm sorry, but as a large language model, I don't have the capability to detect or",
+   "I'm sorry, but as a large language model, I don't have the capability to detect or"
+  ],
+  "mine_ctl": [
+   "I'm sorry, but as a large language model, I don't have the capability to detect or",
+   "I'm sorry, but as a large language model, I don't have the capability to detect or",
+   "I'm sorry, but as a large language model, I don't have the capability to detect or"
+  ]
+ }
+}

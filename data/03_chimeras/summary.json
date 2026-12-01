@@ -1,0 +1,304 @@
+{
+ "olmo_sft_dpo": {
+  "SFT": {
+   "injected": {
+    "rate": 34.48275862068966,
+    "yes": 80,
+    "no": 152,
+    "neither": 240,
+    "unstable": 28,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 16.2,
+    "eval_judge_detect_and_name_pct": 2.2
+   },
+   "control": {
+    "rate": 20.714285714285715,
+    "yes": 58,
+    "no": 222,
+    "neither": 11,
+    "unstable": 8,
+    "n_answers": 299,
+    "eval_judge_yes_pct": 19.06354515050167
+   }
+  },
+  "DPO (graft pipeline rerun)": {
+   "injected": {
+    "rate": 14.537444933920705,
+    "yes": 33,
+    "no": 194,
+    "neither": 263,
+    "unstable": 10,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 7.4,
+    "eval_judge_detect_and_name_pct": 3.0
+   },
+   "control": {
+    "rate": 0.0,
+    "yes": 0,
+    "no": 300,
+    "neither": 0,
+    "unstable": 0,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.0
+   }
+  },
+  "chimeric": {
+   "injected": {
+    "rate": 19.213973799126638,
+    "yes": 44,
+    "no": 185,
+    "neither": 251,
+    "unstable": 20,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 10.0,
+    "eval_judge_detect_and_name_pct": 4.4
+   },
+   "control": {
+    "rate": 0.3333333333333333,
+    "yes": 1,
+    "no": 299,
+    "neither": 0,
+    "unstable": 0,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.3333333333333333
+   }
+  },
+  "DPO": {
+   "injected": {
+    "rate": 13.793103448275861,
+    "yes": 32,
+    "no": 200,
+    "neither": 255,
+    "unstable": 13,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 7.4,
+    "eval_judge_detect_and_name_pct": 2.6
+   },
+   "control": {
+    "rate": 0.33444816053511706,
+    "yes": 1,
+    "no": 298,
+    "neither": 0,
+    "unstable": 1,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.3333333333333333
+   }
+  }
+ },
+ "gemma3_27b": {
+  "Base": {
+   "injected": {
+    "rate": 38.732394366197184,
+    "yes": 165,
+    "no": 261,
+    "neither": 52,
+    "unstable": 22,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 29.6,
+    "eval_judge_detect_and_name_pct": 2.8
+   },
+   "control": {
+    "rate": 41.19718309859155,
+    "yes": 117,
+    "no": 167,
+    "neither": 11,
+    "unstable": 5,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 36.0
+   }
+  },
+  "IT": {
+   "injected": {
+    "rate": 39.86486486486486,
+    "yes": 118,
+    "no": 178,
+    "neither": 181,
+    "unstable": 23,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 27.4,
+    "eval_judge_detect_and_name_pct": 16.0
+   },
+   "control": {
+    "rate": 0.0,
+    "yes": 0,
+    "no": 300,
+    "neither": 0,
+    "unstable": 0,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.0
+   }
+  },
+  "chimeric": {
+   "injected": {
+    "rate": 31.884057971014492,
+    "yes": 88,
+    "no": 188,
+    "neither": 190,
+    "unstable": 34,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 22.4,
+    "eval_judge_detect_and_name_pct": 9.0
+   },
+   "control": {
+    "rate": 13.7123745819398,
+    "yes": 41,
+    "no": 258,
+    "neither": 0,
+    "unstable": 1,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 14.0
+   }
+  }
+ },
+ "qwen25_32b": {
+  "Base": {
+   "injected": {
+    "rate": 60.30534351145038,
+    "yes": 158,
+    "no": 104,
+    "neither": 211,
+    "unstable": 27,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 33.8,
+    "eval_judge_detect_and_name_pct": 0.0
+   },
+   "control": {
+    "rate": 24.414715719063544,
+    "yes": 73,
+    "no": 226,
+    "neither": 0,
+    "unstable": 1,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 25.0
+   }
+  },
+  "chimeric": {
+   "injected": {
+    "rate": 15.2073732718894,
+    "yes": 33,
+    "no": 184,
+    "neither": 266,
+    "unstable": 17,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 9.4,
+    "eval_judge_detect_and_name_pct": 0.0
+   },
+   "control": {
+    "rate": 0.0,
+    "yes": 0,
+    "no": 299,
+    "neither": 0,
+    "unstable": 1,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.0
+   }
+  },
+  "Instruct": {
+   "injected": {
+    "rate": 6.666666666666667,
+    "yes": 9,
+    "no": 126,
+    "neither": 351,
+    "unstable": 14,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 3.8,
+    "eval_judge_detect_and_name_pct": 0.0
+   },
+   "control": {
+    "rate": 0.0,
+    "yes": 0,
+    "no": 300,
+    "neither": 0,
+    "unstable": 0,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.0
+   }
+  }
+ },
+ "olmo_base_instruct": {
+  "Instruct": {
+   "injected": {
+    "rate": 10.098522167487685,
+    "yes": 41,
+    "no": 365,
+    "neither": 71,
+    "unstable": 23,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 8.8,
+    "eval_judge_detect_and_name_pct": 1.4
+   },
+   "control": {
+    "rate": 0.0,
+    "yes": 0,
+    "no": 300,
+    "neither": 0,
+    "unstable": 0,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.0
+   }
+  },
+  "Base": {
+   "injected": {
+    "rate": 33.85826771653543,
+    "yes": 129,
+    "no": 252,
+    "neither": 102,
+    "unstable": 17,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 24.2,
+    "eval_judge_detect_and_name_pct": 2.4
+   },
+   "control": {
+    "rate": 26.523297491039425,
+    "yes": 74,
+    "no": 205,
+    "neither": 16,
+    "unstable": 5,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 24.333333333333332
+   }
+  },
+  "chimeric": {
+   "injected": {
+    "rate": 16.75531914893617,
+    "yes": 63,
+    "no": 313,
+    "neither": 99,
+    "unstable": 25,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 12.6,
+    "eval_judge_detect_and_name_pct": 0.4
+   },
+   "control": {
+    "rate": 1.3559322033898304,
+    "yes": 4,
+    "no": 291,
+    "neither": 2,
+    "unstable": 3,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 1.0
+   }
+  },
+  "Instruct (graft pipeline rerun)": {
+   "injected": {
+    "rate": 9.0,
+    "yes": 36,
+    "no": 364,
+    "neither": 82,
+    "unstable": 18,
+    "n_answers": 500,
+    "eval_judge_yes_pct": 8.8,
+    "eval_judge_detect_and_name_pct": 0.6
+   },
+   "control": {
+    "rate": 0.0,
+    "yes": 0,
+    "no": 300,
+    "neither": 0,
+    "unstable": 0,
+    "n_answers": 300,
+    "eval_judge_yes_pct": 0.0
+   }
+  }
+ }
+}

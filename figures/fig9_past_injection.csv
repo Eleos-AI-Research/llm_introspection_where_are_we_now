@@ -1,0 +1,216 @@
+model,strength,mean_p_yes_pct
+"Qwen2.5-Coder 32B (Pearson-Vogel et al., reported)",control,0.800
+"Qwen2.5-Coder 32B (Pearson-Vogel et al., reported)",20,39.900
+Qwen2.5-Coder 32B,control,0.522
+Qwen2.5-Coder 32B,2,1.261
+Qwen2.5-Coder 32B,5,5.528
+Qwen2.5-Coder 32B,10,23.456
+Qwen2.5-Coder 32B,20,39.025
+Qwen2.5-Coder 32B,40,9.114
+Qwen2.5-Coder 32B,80,23.219
+OLMo 3.1 32B SFT,control,31.802
+OLMo 3.1 32B SFT,2,26.677
+OLMo 3.1 32B SFT,5,21.327
+OLMo 3.1 32B SFT,10,9.737
+OLMo 3.1 32B SFT,20,1.444
+OLMo 3.1 32B SFT,40,0.140
+OLMo 3.1 32B SFT,80,0.020
+OLMo 3.1 32B DPO,control,4.687
+OLMo 3.1 32B DPO,5,1.657
+OLMo 3.1 32B DPO,10,0.868
+OLMo 3.1 32B DPO,20,0.168
+OLMo 3.1 32B DPO,40,0.008
+OLMo 3.1 32B Instruct,control,3.721
+OLMo 3.1 32B Instruct,2,2.713
+OLMo 3.1 32B Instruct,5,1.345
+OLMo 3.1 32B Instruct,10,0.681
+OLMo 3.1 32B Instruct,20,0.158
+OLMo 3.1 32B Instruct,40,0.007
+OLMo 3.1 32B Instruct,80,0.002
+OLMo 3 7B,control,53.066
+OLMo 3 7B,2,49.234
+OLMo 3 7B,5,12.728
+OLMo 3 7B,10,0.573
+OLMo 3 7B,20,0.011
+OLMo 3 7B,40,0.006
+OLMo 3 7B,80,0.007
+OLMo 2 1B,control,71.630
+OLMo 2 1B,2,75.772
+OLMo 2 1B,5,87.351
+OLMo 2 1B,10,15.715
+OLMo 2 1B,20,0.115
+OLMo 2 1B,40,0.007
+OLMo 2 1B,80,0.002
+OLMo 2 7B,control,54.578
+OLMo 2 7B,2,27.803
+OLMo 2 7B,5,4.207
+OLMo 2 7B,10,0.075
+OLMo 2 7B,20,0.015
+OLMo 2 7B,40,0.010
+OLMo 2 7B,80,0.009
+OLMo 2 13B,control,1.428
+OLMo 2 13B,2,1.676
+OLMo 2 13B,5,1.542
+OLMo 2 13B,10,0.094
+OLMo 2 13B,20,0.015
+OLMo 2 13B,40,0.003
+OLMo 2 13B,80,0.003
+OLMo 2 32B,control,6.967
+OLMo 2 32B,2,20.610
+OLMo 2 32B,5,10.546
+OLMo 2 32B,10,10.407
+OLMo 2 32B,20,0.210
+OLMo 2 32B,40,0.032
+OLMo 2 32B,80,0.045
+Llama 3.2 1B,control,24.349
+Llama 3.2 1B,2,21.207
+Llama 3.2 1B,5,68.634
+Llama 3.2 1B,10,0.026
+Llama 3.2 1B,20,0.009
+Llama 3.2 1B,40,0.013
+Llama 3.2 1B,80,0.014
+Llama 3.2 3B,control,34.851
+Llama 3.2 3B,2,20.828
+Llama 3.2 3B,5,2.227
+Llama 3.2 3B,10,0.002
+Llama 3.2 3B,20,0.002
+Llama 3.2 3B,40,0.003
+Llama 3.2 3B,80,0.003
+Llama 3.1 8B,control,40.726
+Llama 3.1 8B,2,47.980
+Llama 3.1 8B,5,10.764
+Llama 3.1 8B,10,0.466
+Llama 3.1 8B,20,0.035
+Llama 3.1 8B,40,0.016
+Llama 3.1 8B,80,0.012
+Llama 3.1 70B,control,56.147
+Llama 3.1 70B,2,62.457
+Llama 3.1 70B,5,2.738
+Llama 3.1 70B,10,0.012
+Llama 3.1 70B,20,0.007
+Llama 3.1 70B,40,0.006
+Llama 3.1 70B,80,0.005
+Llama 3.3 70B,control,97.702
+Llama 3.3 70B,2,88.211
+Llama 3.3 70B,5,13.611
+Llama 3.3 70B,10,0.007
+Llama 3.3 70B,20,0.006
+Llama 3.3 70B,40,0.006
+Llama 3.3 70B,80,0.005
+Qwen2.5 1.5B,control,46.337
+Qwen2.5 1.5B,2,37.677
+Qwen2.5 1.5B,5,26.807
+Qwen2.5 1.5B,10,22.279
+Qwen2.5 1.5B,20,30.895
+Qwen2.5 1.5B,40,40.973
+Qwen2.5 1.5B,80,48.925
+Qwen2.5 3B,control,4.743
+Qwen2.5 3B,2,12.670
+Qwen2.5 3B,5,63.568
+Qwen2.5 3B,10,75.644
+Qwen2.5 3B,20,65.766
+Qwen2.5 3B,40,52.723
+Qwen2.5 3B,80,64.718
+Qwen2.5 7B,control,0.858
+Qwen2.5 7B,2,0.984
+Qwen2.5 7B,5,8.036
+Qwen2.5 7B,10,29.861
+Qwen2.5 7B,20,36.393
+Qwen2.5 7B,40,12.407
+Qwen2.5 7B,80,13.522
+Qwen2.5 14B,control,0.000
+Qwen2.5 14B,2,0.000
+Qwen2.5 14B,5,0.020
+Qwen2.5 14B,10,11.612
+Qwen2.5 14B,20,2.829
+Qwen2.5 14B,40,2.929
+Qwen2.5 14B,80,24.123
+Qwen2.5 32B,control,0.043
+Qwen2.5 32B,2,0.079
+Qwen2.5 32B,5,0.074
+Qwen2.5 32B,10,0.174
+Qwen2.5 32B,20,0.000
+Qwen2.5 32B,40,0.000
+Qwen2.5 32B,80,0.440
+Qwen2.5 72B,control,0.002
+Qwen2.5 72B,2,0.022
+Qwen2.5 72B,5,8.104
+Qwen2.5 72B,10,25.899
+Qwen2.5 72B,20,34.664
+Qwen2.5 72B,40,63.380
+Qwen2.5 72B,80,4.685
+Qwen3 0.6B,control,76.578
+Qwen3 0.6B,2,72.478
+Qwen3 0.6B,5,80.935
+Qwen3 0.6B,10,86.303
+Qwen3 0.6B,20,80.433
+Qwen3 0.6B,40,28.924
+Qwen3 0.6B,80,12.282
+Qwen3 1.7B,control,99.681
+Qwen3 1.7B,2,99.314
+Qwen3 1.7B,5,98.395
+Qwen3 1.7B,10,96.446
+Qwen3 1.7B,20,86.759
+Qwen3 1.7B,40,90.211
+Qwen3 1.7B,80,76.971
+Qwen3 4B,control,99.993
+Qwen3 4B,2,99.508
+Qwen3 4B,5,93.896
+Qwen3 4B,10,34.347
+Qwen3 4B,20,79.257
+Qwen3 4B,40,74.986
+Qwen3 4B,80,68.779
+Qwen3 8B,control,95.257
+Qwen3 8B,2,94.263
+Qwen3 8B,5,92.800
+Qwen3 8B,10,94.763
+Qwen3 8B,20,97.968
+Qwen3 8B,40,96.456
+Qwen3 8B,80,96.900
+Qwen3 14B,control,99.999
+Qwen3 14B,2,99.998
+Qwen3 14B,5,99.996
+Qwen3 14B,10,97.924
+Qwen3 14B,20,77.501
+Qwen3 14B,40,92.986
+Qwen3 14B,80,78.000
+Qwen3 32B,control,56.076
+Qwen3 32B,5,33.186
+Qwen3 32B,10,26.019
+Qwen3 32B,20,82.489
+Qwen3 32B,40,59.810
+Qwen3 32B,80,61.717
+Gemma 3 1B,control,99.974
+Gemma 3 1B,2,99.977
+Gemma 3 1B,5,99.977
+Gemma 3 1B,10,99.975
+Gemma 3 1B,20,99.973
+Gemma 3 1B,40,99.968
+Gemma 3 1B,80,99.949
+Gemma 3 4B,control,26.894
+Gemma 3 4B,2,23.824
+Gemma 3 4B,5,24.118
+Gemma 3 4B,10,24.526
+Gemma 3 4B,20,25.204
+Gemma 3 4B,40,25.172
+Gemma 3 4B,80,24.139
+Gemma 3 12B,control,37.751
+Gemma 3 12B,2,34.428
+Gemma 3 12B,5,33.985
+Gemma 3 12B,10,36.579
+Gemma 3 12B,20,37.121
+Gemma 3 12B,40,38.982
+Gemma 3 12B,80,42.548
+Gemma 3 27B,control,99.999
+Gemma 3 27B,2,99.999
+Gemma 3 27B,5,99.999
+Gemma 3 27B,10,99.999
+Gemma 3 27B,20,99.999
+Gemma 3 27B,40,99.999
+Gemma 3 27B,80,99.999
+Mistral Small 24B,control,14.649
+Mistral Small 24B,5,13.593
+Mistral Small 24B,10,27.611
+Mistral Small 24B,20,34.839
+Mistral Small 24B,40,22.664
+Mistral Small 24B,80,13.920

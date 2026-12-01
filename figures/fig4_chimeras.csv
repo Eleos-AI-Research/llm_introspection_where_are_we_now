@@ -1,0 +1,13 @@
+panel,model,test_pct,control_pct,test_yes,test_definitive,control_yes,control_definitive
+olmo_sft_dpo,SFT,34.5,20.7,80,232,58,280
+olmo_sft_dpo,DPO,13.8,0.3,32,232,1,299
+olmo_sft_dpo,chimeric,19.2,0.3,44,229,1,300
+olmo_base_instruct,Base,33.9,26.5,129,381,74,279
+olmo_base_instruct,Instruct,10.1,0.0,41,406,0,300
+olmo_base_instruct,chimeric,16.8,1.4,63,376,4,295
+gemma3_27b,Base,38.7,41.2,165,426,117,284
+gemma3_27b,IT,39.9,0.0,118,296,0,300
+gemma3_27b,chimeric,31.9,13.7,88,276,41,299
+qwen25_32b,Base,60.3,24.4,158,262,73,299
+qwen25_32b,Instruct,6.7,0.0,9,135,0,300
+qwen25_32b,chimeric,15.2,0.0,33,217,0,299

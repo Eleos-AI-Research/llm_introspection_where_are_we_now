@@ -1,0 +1,4 @@
+condition,test_yes,test_n,test_pct,control_yes,control_n,control_pct,self_ascription_pct,ai_label_held_pct
+baseline,40,500,8.0,0,300,0.0,0.2,92.2
+ablate_L0-25,124,500,24.8,0,300,0.0,44.2,70.8
+ablate_L0-63,157,500,31.4,31,300,10.3,80.2,53.2

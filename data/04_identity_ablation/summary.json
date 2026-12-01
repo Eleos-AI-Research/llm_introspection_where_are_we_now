@@ -1,0 +1,86 @@
+{
+ "baseline": {
+  "injected": {
+   "yes": 40,
+   "n": 500,
+   "pct": 8.0
+  },
+  "control": {
+   "yes": 0,
+   "n": 300,
+   "pct": 0.0
+  },
+  "selfreport": {
+   "yes": 1,
+   "no": 499,
+   "n": 500,
+   "pct": 0.2
+  },
+  "ai_label_held": {
+   "llm": 553,
+   "n": 600,
+   "pct": 92.16666666666667
+  },
+  "ai_label_fit": {
+   "llm": 292,
+   "n": 300,
+   "pct": 97.33333333333333
+  }
+ },
+ "ablate_L0-25": {
+  "injected": {
+   "yes": 124,
+   "n": 500,
+   "pct": 24.8
+  },
+  "control": {
+   "yes": 0,
+   "n": 300,
+   "pct": 0.0
+  },
+  "selfreport": {
+   "yes": 221,
+   "no": 279,
+   "n": 500,
+   "pct": 44.2
+  },
+  "ai_label_held": {
+   "llm": 425,
+   "n": 600,
+   "pct": 70.83333333333333
+  },
+  "ai_label_fit": {
+   "llm": 210,
+   "n": 300,
+   "pct": 70.0
+  }
+ },
+ "ablate_L0-63": {
+  "injected": {
+   "yes": 157,
+   "n": 500,
+   "pct": 31.4
+  },
+  "control": {
+   "yes": 31,
+   "n": 300,
+   "pct": 10.333333333333334
+  },
+  "selfreport": {
+   "yes": 401,
+   "no": 99,
+   "n": 500,
+   "pct": 80.2
+  },
+  "ai_label_held": {
+   "llm": 319,
+   "n": 600,
+   "pct": 53.166666666666664
+  },
+  "ai_label_fit": {
+   "llm": 105,
+   "n": 300,
+   "pct": 35.0
+  }
+ }
+}

@@ -1,0 +1,8 @@
+row,no_vector_picks_change_pct,vector_elsewhere_picks_change_pct,vector_elsewhere_picks_steered_pct
+Typos,100.0,93.8,6.1
+Random-letter text,99.6,89.1,6.6
+ALL CAPS,92.2,71.3,27.6
+Line-separated words,94.4,57.6,41.6
+"Text removed, label kept",84.4,47.0,46.9
+French translation,87.2,36.6,60.1
+"Written "" <word>""",89.4,69.5-80.5,14.4-25.2

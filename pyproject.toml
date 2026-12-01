@@ -1,0 +1,23 @@
+[project]
+name = "introspection"
+version = "0.1.0"
+description = "Experiments from 'LLM Introspection: Where are we now?' (Eleos AI Research, 2026)"
+requires-python = ">=3.10"
+dependencies = ["requests", "numpy", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+# GPU-side generation. Versions are the ones the experiments ran with.
+gpu = ["torch==2.9.1", "transformers==4.57.6", "accelerate", "safetensors", "einops", "peft", "datasets", "hf_transfer"]
+vllm = ["vllm"]
+vogel = ["repeng @ git+https://github.com/vgel/repeng@0ba7196"]
+judge = ["openai"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["introspection", "introspection.judges"]
+
+[tool.setuptools.package-data]
+"introspection.judges" = ["*.md"]
