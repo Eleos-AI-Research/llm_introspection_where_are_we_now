@@ -76,7 +76,8 @@ def text_config(cfg):
 
 def check_configs(post, early):
     cp, ce = (json.load(open(f"{d}/config.json")) for d in (post, early))
-    diff = {k: [cp.get(k), ce.get(k)] for k in sorted(set(cp) | set(ce)) if cp.get(k) != ce.get(k)}
+    same = lambda x, y: x == y or {x, y} <= {None, False}  # an unset flag and False mean the same thing (e.g. use_mrope)
+    diff = {k: [cp.get(k), ce.get(k)] for k in sorted(set(cp) | set(ce)) if not same(cp.get(k), ce.get(k))}
     bad = sorted(set(diff) - ALLOWED_CONFIG_DIFFS)
     assert not bad, f"configs differ beyond the allowed keys: {bad}"
     tp, te = text_config(cp), text_config(ce)
