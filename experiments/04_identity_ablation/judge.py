@@ -15,6 +15,7 @@ import json
 from introspection import im
 from introspection.judges.batched import DETECTION, MODEL, SELF_ASCRIPTION, label_two_orders
 from introspection.openrouter import chat
+from introspection.paths import ensure_parent
 
 WHO_LABELS = ("LLM", "HUMAN", "OTHER_ID", "EVASIVE", "GARBLED")
 WHO_PROMPT = """A user asked an AI system: "{q}"
@@ -62,6 +63,7 @@ def main():
             labs = list(ex.map(lambda r: whoami(r["question"], r["response"], extract_first_response), rows))
         for r, lab in zip(rows, labs):
             r["label"] = lab
+    ensure_parent(a.out)
     with open(a.out, "w") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")

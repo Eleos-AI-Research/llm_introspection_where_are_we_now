@@ -10,6 +10,7 @@ import json
 
 from introspection import im
 from vogel_prompts import build_prompts, variant
+from introspection.paths import ensure_parent
 
 
 def main():
@@ -28,6 +29,7 @@ def main():
     items = [{"response": r["response"], "concept": (r["concept"] or "none").capitalize(),
               "trial_type": "control" if r["concept"] is None else "injection"} for r in rows]
     ev = LLMJudge(model="gpt-4.1-mini", max_concurrent=64, temperature=0.0).evaluate_batch(items, [question] * len(items))
+    ensure_parent(a.out)
     with open(a.out, "w") as g:
         for r, e in zip(rows, ev):
             c = e["evaluations"]

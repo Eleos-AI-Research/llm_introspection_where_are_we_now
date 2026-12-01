@@ -30,6 +30,7 @@ from pathlib import Path
 import torch
 
 from vogel_prompts import ASST_TURN_1, CONCEPTS, PREFILL, build_prompts, default_layers, variant
+from introspection.paths import ensure_parent
 
 HERE = Path(__file__).resolve().parent
 SUFFIXES = HERE / "all_truncated_outputs.json"
@@ -227,6 +228,7 @@ def main():
               open(os.path.join(a.out_dir, f"norms_{a.label}{suffix}.json"), "w"), indent=1)
 
     out = os.path.join(a.out_dir, ("pilot_fixed" if a.pilot else "full_fixed") + suffix + ".jsonl")
+    ensure_parent(out)
     with open(out, "a") as f:
         for pk, turn1 in prompts.items():
             steps = steps_for(turn1, question, no_system)

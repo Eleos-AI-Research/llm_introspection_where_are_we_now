@@ -29,6 +29,7 @@ from introspection import im
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "02_mental_state_battery"))
 from battery import INTROS, QUESTIONS, prompt  # noqa: E402
+from introspection.paths import ensure_parent
 
 LAYER, S, TEMP, NT, NCTL, B = 25, 4.0, 1.0, 10, 300, 50
 CONDITIONS = {"baseline": None, "ablate_L0-25": "0-25", "ablate_L0-63": "0-63"}
@@ -93,6 +94,7 @@ def main():
     battery = [(q, prompt("chat", INTROS["researcher"], q["text"], tok)) for q in QUESTIONS]
 
     done = {(r["condition"], r["task"]) for r in map(json.loads, open(a.out))} if os.path.exists(a.out) else set()
+    ensure_parent(a.out)
     f = open(a.out, "a")
     w = lambda **r: f.write(json.dumps(r, ensure_ascii=False) + "\n")
     for c in a.conditions:

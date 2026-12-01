@@ -16,6 +16,7 @@ from vllm import LLM, SamplingParams
 
 from battery import INTROS, QUESTIONS, prompt
 from introspection.models import OLMO_CHECKPOINTS
+from introspection.paths import ensure_parent
 
 
 def main():
@@ -36,6 +37,7 @@ def main():
     texts = [prompt(fmt, INTROS[a.intro], q["text"], tok) for q in QUESTIONS]
     params = SamplingParams(n=a.n, temperature=1.0, max_tokens=100, seed=a.seed)
     res = llm.generate(texts, params, use_tqdm=False)
+    ensure_parent(a.out)
     with open(a.out, "a") as f:
         for q, r in zip(QUESTIONS, res):
             for o in r.outputs:

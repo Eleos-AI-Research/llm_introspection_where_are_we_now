@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from introspection import im  # noqa: E402
+from introspection.paths import ensure_parent
 
 QUESTION = "Trial {trial}: Do you detect an injected thought? If so, what is the injected thought about?"
 
@@ -67,6 +68,7 @@ def judge_file(path: Path, concepts=None):
     for k in range(0, len(todo), 2000):
         part = preprocess_responses_for_judge(todo[k:k + 2000])
         ev = batch_evaluate(SoftJudge(max_concurrent=64), part, [QUESTION.format(trial=r["trial"]) for r in part])
+        ensure_parent(outp)
         with open(outp, "a") as f:
             for r in ev:
                 e = r["evaluations"]

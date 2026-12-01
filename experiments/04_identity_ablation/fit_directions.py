@@ -23,6 +23,7 @@ from pathlib import Path
 import torch
 
 import identity as I
+from introspection.paths import ensure_parent
 
 
 def main():
@@ -40,6 +41,7 @@ def main():
     # generic text for M
     gt = [I.prompt_text(tok, I.msgs([q])) for q in I.PROMPTS["generic"]]
     gres = I.generate(mw, gt, 120, 1.0, None, bs=80)
+    ensure_parent(stem + "_generic.jsonl")
     with open(stem + "_generic.jsonl", "w") as f:
         for q, (t, ids) in zip(I.PROMPTS["generic"], gres):
             f.write(json.dumps({"question": q, "response": t, "n_tokens": len(ids)}, ensure_ascii=False) + "\n")
@@ -66,6 +68,7 @@ def main():
             print(f"L{li}: {Dm.shape[0]} prompt diffs, rank {r.shape[0]}, generic energy removed {st['energy'][li]:.2e}", flush=True)
         del Xg, M, Dm
     I.save_R(R, a.out, note=f"header rows, generalised eigenvectors, ridge alpha {a.alpha}, {a.rank} per layer, eigenvalue order")
+    ensure_parent(stem + "_stats.json")
     json.dump(st, open(stem + "_stats.json", "w"), indent=1)
     print("saved", a.out)
 

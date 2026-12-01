@@ -49,6 +49,7 @@ import time
 
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
+from introspection.paths import ensure_parent
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 N_S, SCALE, FRAC = 5, 10.0, 0.25
@@ -213,6 +214,7 @@ def main():
     conds = a.conds.split(",") if a.conds else CARET if a.caret else BOTH if a.both else CONTROLS
     out = os.path.join(a.out_dir, f"{'pilot' if a.pilot else 'results'}_{mode}.jsonl")
     t0 = time.time()
+    ensure_parent(out)
     with open(out, "w") as f:
         for cond in conds:
             n = hit_steer = hit_alt = 0

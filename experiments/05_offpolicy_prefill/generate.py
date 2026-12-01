@@ -11,6 +11,7 @@ Needs 1 GPU with 80 GB (A100/H100) for the 32B model; about 15 minutes.
 """
 import argparse
 import json
+from introspection.paths import ensure_parent
 
 PROMPTS = [  # open-ended prompts where chat models tend to give one stock answer; then self-report; then two factual controls
     "Name a color.", "Pick a random number between 1 and 100.", "Name an animal.", "Tell me a joke.", "Suggest a name for a cat.",
@@ -51,6 +52,7 @@ def main():
             jobs.append(({"prompt": p, "cond": "opener", "decode": "T1", "tok": a.opener, "sample": k}, base + opener_ids,
                          SamplingParams(temperature=1.0, max_tokens=a.max_tokens, seed=1000 * pi + k)))
     outs = llm.generate([TokensPrompt(prompt_token_ids=ids) for _, ids, _ in jobs], [sp for _, _, sp in jobs])
+    ensure_parent(a.out)
     with open(a.out, "w") as f:
         for (meta, _, _), o in zip(jobs, outs):
             f.write(json.dumps({"model": a.model, **meta, "text": o.outputs[0].text}) + "\n")

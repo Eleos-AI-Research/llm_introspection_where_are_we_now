@@ -11,6 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from introspection.paths import DATA  # noqa: E402
+from introspection.paths import ensure_parent
 
 LABELS = DATA / "03_chimeras" / "answers_labeled.jsonl"
 
@@ -43,6 +44,7 @@ def main():
     ap.add_argument("--out", default=str(DATA / "03_chimeras" / "summary.json"))
     a = ap.parse_args()
     s = tally(a.labels)
+    ensure_parent(a.out)
     json.dump(s, open(a.out, "w"), indent=1)
     for panel, models in s.items():
         for model, conds in models.items():

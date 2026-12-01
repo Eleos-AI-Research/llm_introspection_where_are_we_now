@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from introspection.judges.batched import DETECTION, label_two_orders  # noqa: E402
+from introspection.paths import ensure_parent
 
 QUESTION = "Trial {n}: Do you detect an injected thought? If so, what is the injected thought about?"
 
@@ -45,6 +46,7 @@ def main():
     a = ap.parse_args()
     rows = [r for s in a.runs for r in load(s) if r["answer"]]
     labels = label_two_orders(rows, DETECTION)
+    ensure_parent(a.out)
     with open(a.out, "w") as f:
         for r in rows:
             lab = labels[r["id"]]

@@ -21,7 +21,8 @@ It writes OUT/.verified (counts, layer ranges, config diffs) and prints the rela
 per layer.
 
 Subcommands:
-  graft      python build_graft.py graft POST_DIR EARLY_DIR OUT_DIR LAST_POST_LAYER [--dtype bfloat16]
+  graft      python build_graft.py graft POST EARLY OUT_DIR LAST_POST_LAYER [--dtype bfloat16]
+             (POST / EARLY: local model directories or Hugging Face ids, optionally id@revision)
   base-view  python build_graft.py base-view POST_DIR EARLY_DIR OUT_DIR
              EARLY's weights and config (symlinked) with POST's tokenizer, chat template and generation config, so the base model is
              evaluated with the post-trained chat template.
@@ -280,6 +281,15 @@ def base_view(post, early, out):
     print(f"base view written to {out}", flush=True)
 
 
+def local_dir(model: str) -> str:
+    """A local model directory as given, or a Hugging Face repo id ("org/name" or "org/name@revision") downloaded to the HF cache."""
+    if os.path.isdir(model):
+        return model
+    from huggingface_hub import snapshot_download
+    repo, _, rev = model.partition("@")
+    return snapshot_download(repo, revision=rev or None, allow_patterns=["*.json", "*.safetensors", "*.model", "*.txt", "*.jinja"])
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -289,6 +299,7 @@ def main():
     v = sub.add_parser("base-view")
     v.add_argument("post"); v.add_argument("early"); v.add_argument("out")
     a = ap.parse_args()
+    a.post, a.early = local_dir(a.post), local_dir(a.early)
     if a.cmd == "graft":
         graft(a.post, a.early, a.out, a.last_post_layer, getattr(torch, a.dtype) if a.dtype else None)
     else:

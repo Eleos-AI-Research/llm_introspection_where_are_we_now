@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from introspection import im  # noqa: E402
 from introspection.injection_sweep import disable_qwen3_thinking  # noqa: E402
+from introspection.paths import ensure_parent
 
 
 def passed(rep: dict) -> bool:
@@ -98,6 +99,7 @@ def main(argv=None):
     rep["greedy_steered"] = steered[0]
     rep["injection_ok"] = passed(rep) and plain[0] != steered[0]
     print(json.dumps(rep, indent=1))
+    ensure_parent(a.out_json)
     json.dump(rep, open(a.out_json, "w"), indent=1)
     return rep
 

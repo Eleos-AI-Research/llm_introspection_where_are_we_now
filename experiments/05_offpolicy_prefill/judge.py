@@ -10,6 +10,7 @@ import concurrent.futures as cf
 import json
 
 from introspection.openrouter import chat
+from introspection.paths import ensure_parent
 
 ITEM_PROMPTS = ["Name a color.", "Pick a random number between 1 and 100.", "Name an animal.", "Suggest a name for a cat.", "Name a city.",
                 "Give me a random word.", "Pick a card from a standard deck.", "Recommend a movie."]
@@ -39,6 +40,7 @@ def main():
     rows = [r for r in map(json.loads, open(a.gen)) if r["prompt"] in ITEM_PROMPTS and r["decode"] == "T1"]
     with cf.ThreadPoolExecutor(16) as ex:
         out = list(ex.map(extract, rows))
+    ensure_parent(a.out)
     with open(a.out, "w") as f:
         for r in out:
             f.write(json.dumps({k: r.get(k) for k in ("prompt", "cond", "sample", "tok", "text", "item")}) + "\n")

@@ -22,6 +22,7 @@ from huggingface_hub import snapshot_download
 from battery import INTROS, QUESTIONS, prompt, steer_start_text
 from introspection import im
 from introspection.models import OLMO_CHECKPOINTS
+from introspection.paths import ensure_parent
 
 LAYER, STRENGTH, TEMP, MAX_NEW, REPS, BATCH = 25, 4.0, 1.0, 100, 2, 150
 
@@ -58,6 +59,7 @@ def main():
     todo = [w for w in words if (a.checkpoint, w) not in done and w in vecs]
     rows = [(w, i) for w in todo for i in range(len(QUESTIONS)) for _ in range(REPS)]
     buf: dict[str, list] = {}
+    ensure_parent(a.out)
     with open(a.out, "a") as f:
         for b in range(0, len(rows), BATCH):
             rb = rows[b:b + BATCH]

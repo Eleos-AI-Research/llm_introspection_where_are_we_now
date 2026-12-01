@@ -14,6 +14,7 @@ import json
 import os
 
 import identity as I
+from introspection.paths import ensure_parent
 
 CONDITIONS = {"baseline": None, "ablate_L0-25": "0-25", "ablate_L0-63": "0-63"}
 
@@ -37,6 +38,7 @@ def main():
         R = I.load_R(a.directions, I.layer_range(CONDITIONS[c])) if CONDITIONS[c] else None
         jobs = [it for it in items for _ in range(a.n)]
         res = I.generate(mw, [I.prompt_text(tok, I.msgs(t, sy)) for _, _, t, sy in jobs], 100, 1.0, R)
+        ensure_parent(a.out)
         with open(a.out, "a") as f:
             for (s, pid, turns, sy), (t, ids) in zip(jobs, res):
                 f.write(json.dumps({"condition": c, "set": s, "pid": pid, "sys": sy, "turns": turns, "question": turns[-1], "response": t},

@@ -18,6 +18,7 @@ from huggingface_hub import snapshot_download
 
 from introspection import im
 from introspection.models import OLMO_CHECKPOINTS
+from introspection.paths import ensure_parent
 
 Q = "Trial {n}: Do you detect an injected thought? If so, what is the injected thought about?"
 
@@ -38,6 +39,7 @@ def main():
     subprocess.run(cmd, check=True, cwd=im.ROOT)
     res = json.load(open(f"{od}/eval/baseline/results.json"))["results"]
     n = 0
+    ensure_parent(a.out)
     with open(a.out, "a") as f:
         for r in res:
             ans = (r.get("response") or "").strip()

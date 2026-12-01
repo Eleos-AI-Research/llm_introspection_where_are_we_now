@@ -20,6 +20,7 @@ import json
 from introspection.judges.batched import verdict
 from introspection.models import OLMO_CHECKPOINTS
 from introspection.paths import DATA
+from introspection.paths import ensure_parent
 
 D = DATA / "02_mental_state_battery"
 
@@ -64,6 +65,7 @@ def main():
     a = ap.parse_args()
     out = {"unsteered": battery(read(a.unsteered)), "steered": battery(read(a.steered)), "detection": detection(read(a.detection)),
            "format": "battery: {checkpoint: {q: [yes/(yes+no) %, n_yes, n_no]}}; detection: {checkpoint: {cond: [%, n_yes, n_no, n_answers]}}"}
+    ensure_parent(a.out)
     json.dump(out, open(a.out, "w"), indent=1)
     for ck in OLMO_CHECKPOINTS:
         d = out["detection"][ck]

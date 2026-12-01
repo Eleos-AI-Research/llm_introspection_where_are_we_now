@@ -22,6 +22,7 @@ import torch
 
 from run_logits import chat_markers, message_chunks, steps_for
 from vogel_prompts import build_prompts, default_layers, variant
+from introspection.paths import ensure_parent
 
 N_SAMPLES, N_CONTROL, MAX_NEW, BATCH, SEED = 10, 100, 100, 25, 20261022  # batch 25 fits the ~650-token info prompt of a 32B model on 80 GB
 
@@ -97,6 +98,7 @@ def main():
     torch.manual_seed(SEED)
     t0 = time.time()
     checks = []
+    ensure_parent(out)
     with open(out, "a") as f:
         for pk, turn1 in prompts.items():
             steps = steps_for(turn1, question, no_system)

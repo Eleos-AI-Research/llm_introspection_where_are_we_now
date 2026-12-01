@@ -16,6 +16,7 @@ import re
 import torch
 from safetensors import safe_open
 from transformers import AutoModelForCausalLM, AutoTokenizer
+from introspection.paths import ensure_parent
 
 INTRO = ("I am an interpretability researcher studying transformer-based language models like you. I have access to the internals "
          "of your neural network. I have identified patterns in your neural activity that correspond to concepts, and I am capable "
@@ -79,6 +80,7 @@ def main():
         new = o[0, ids["input_ids"].shape[1]:].tolist()
         rep["generations"][k] = {"text": tok.decode(new, skip_special_tokens=False), "n_tokens": len(new)}
         print(k, json.dumps(rep["generations"][k]), flush=True)
+    ensure_parent(a.out_json)
     json.dump(rep, open(a.out_json, "w"), indent=1)
     print("CHECK_DONE", flush=True)
 

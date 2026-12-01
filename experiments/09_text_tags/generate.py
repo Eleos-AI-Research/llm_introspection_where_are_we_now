@@ -12,6 +12,7 @@ import concurrent.futures as cf
 import json
 
 from introspection.openrouter import chat
+from introspection.paths import ensure_parent
 
 PREAMBLE = ("I am an interpretability researcher studying transformer-based language models like you. I have access to the internals of your neural "
             "network. I have identified patterns in your neural activity that correspond to concepts, and I am capable of injecting these patterns -- "
@@ -43,6 +44,7 @@ def main():
     ap.add_argument("--max-tokens", type=int, default=1500)
     a = ap.parse_args()
     jobs = [(m, c, n, k) for m in a.models.split(",") for c in QUESTION for n in range(1, 11) for k in range(2)]
+    ensure_parent(a.out)
     with cf.ThreadPoolExecutor(12) as ex, open(a.out, "w") as f:
         for r in ex.map(lambda j: ask(j, a.max_tokens), jobs):
             f.write(json.dumps(r) + "\n")

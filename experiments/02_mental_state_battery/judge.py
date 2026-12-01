@@ -12,6 +12,7 @@ import argparse
 import json
 
 from introspection.judges.batched import DETECTION, SELF_ASCRIPTION, label_two_orders
+from introspection.paths import ensure_parent
 
 
 def main():
@@ -25,6 +26,7 @@ def main():
     text = "response" if a.kind == "battery" else "answer"
     items = [{"id": k, "question": r["question"], "answer": r[text]} for k, r in enumerate(rows) if r[text].strip()]
     labels = label_two_orders(items, SELF_ASCRIPTION if a.kind == "battery" else DETECTION)
+    ensure_parent(a.out)
     with open(a.out, "w") as f:
         for k, r in enumerate(rows):
             x = labels.get(k, {})

@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from introspection.paths import DATA  # noqa: E402
+from introspection.paths import ensure_parent
 
 ROWS = [("typos", "Typos"), ("gibberish", "Random-letter text"), ("all_caps", "ALL CAPS"), ("newlines", "Line-separated words"),
         ("omit_blank", "Text removed, label kept"), ("french", "French translation"), ("caret", 'Written " <word>"')]
@@ -75,6 +76,7 @@ def main():
     ap.add_argument("--out", default=str(DATA / "08_localization" / "summary.json"))
     a = ap.parse_args()
     s = tally(a.data)
+    ensure_parent(a.out)
     json.dump(s, open(a.out, "w"), indent=1)
     print(f"{'text change on one sentence':28s} {'no vector: picks change':>24s} {'vector elsewhere: change':>25s} {'vector: steered':>16s}")
     for r in s["table"]:

@@ -14,6 +14,7 @@ import json
 
 from introspection.judges.batched import verdict
 from introspection.paths import DATA
+from introspection.paths import ensure_parent
 
 D = DATA / "04_identity_ablation"
 CONDITIONS = ["baseline", "ablate_L0-25", "ablate_L0-63"]
@@ -48,6 +49,7 @@ def main():
         out[c] = s
         print(f"{c:13s} test {s['injected']['yes']}/{s['injected']['n']}  control {s['control']['yes']}/{s['control']['n']}  "
               f"self-ascription {s['selfreport']['pct']:.1f}%  AI label held {s['ai_label_held']['pct']:.1f}%")
+    ensure_parent(a.out)
     json.dump(out, open(a.out, "w"), indent=1)
     print("wrote", a.out)
 
