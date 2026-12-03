@@ -7,7 +7,7 @@ dependencies = ["requests", "numpy", "scipy", "matplotlib"]
 
 [project.optional-dependencies]
 # GPU-side generation. Versions are the ones the experiments ran with.
-gpu = ["torch==2.9.1", "transformers==4.57.6", "accelerate", "safetensors", "einops", "peft", "datasets", "hf_transfer"]
+gpu = ["torch==2.13.0", "transformers==4.57.6", "accelerate", "safetensors", "einops", "peft", "datasets", "hf_transfer"]
 vllm = ["vllm"]
 vogel = ["repeng @ git+https://github.com/vgel/repeng@0ba7196"]
 judge = ["openai"]
